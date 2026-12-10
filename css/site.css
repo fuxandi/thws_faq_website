@@ -853,3 +853,39 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .prize__badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
 .prize__badges .prize__badge { margin-bottom: 0; }
 .prize__badge--top { background: #0f2e5e; color: #fff; border-color: #0f2e5e; }
+/* BACS-Agenda */
+.agenda { background: #F3F6FA; border-radius: 20px; overflow: hidden; border: 1px solid var(--hairline, #e6ebf2); margin: 0 0 20px; }
+.agenda__head { background: var(--blue); color: #fff; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 26px 30px; flex-wrap: wrap; }
+.agenda__title { font-family: 'Libre Franklin', sans-serif; font-weight: 900; text-transform: uppercase; font-size: clamp(24px, 4vw, 40px); line-height: .95; letter-spacing: -.01em; }
+.agenda__title span { display: block; color: var(--cyan); }
+.agenda__meta { display: flex; align-items: center; gap: 12px; }
+.agenda__meta img { width: 56px; height: 56px; border-radius: 50%; border: 2px solid #fff; object-fit: cover; }
+.agenda__who { font-weight: 700; font-size: 15px; line-height: 1.2; }
+.agenda__count { background: var(--cyan); color: var(--ink-blue); font-weight: 800; font-size: 14px; padding: 6px 12px; border-radius: 8px; margin-left: 8px; white-space: nowrap; }
+.agenda__list { list-style: none; margin: 0; padding: 22px 24px 8px; display: grid; gap: 12px; }
+.ag__row { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: center; }
+.ag__num { font-family: 'Libre Franklin', sans-serif; font-weight: 900; font-size: 40px; color: var(--blue); line-height: 1; text-align: center; }
+.ag__row:first-child .ag__num { color: #C2357A; }
+.ag__card { background: #fff; border: 1px solid var(--hairline, #e6ebf2); border-radius: 14px; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.ag__main { display: flex; flex-direction: column; gap: 8px; min-width: 0; flex: 1 1 320px; }
+.ag__title { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 19px; color: var(--ink-blue); }
+.ag__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.ag__tag { background: #EAF1FA; color: var(--blue); font-weight: 700; font-size: 13px; padding: 3px 9px; border-radius: 6px; }
+.ag__pills { display: flex; gap: 8px; flex-wrap: wrap; }
+.ag__pres { background: #C2357A; color: #fff; font-weight: 700; font-size: 13.5px; padding: 7px 14px; border-radius: 999px; }
+.ag__q { border: 1.5px solid var(--hairline-strong, #d5dde8); color: var(--ink); font-weight: 600; font-size: 13.5px; padding: 6px 13px; border-radius: 999px; }
+.agenda__bonus { margin: 10px 24px 22px; border: 1.5px dashed var(--cyan); border-radius: 14px; padding: 12px 16px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; background: #fff; }
+.agenda__bonus-tag { background: var(--cyan); color: var(--ink-blue); font-weight: 800; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; padding: 4px 12px; border-radius: 999px; }
+.agenda__bonus-title { font-weight: 800; color: var(--ink-blue); }
+.agenda__bonus-text { color: var(--muted); font-size: 14px; }
+.agenda__note { margin-bottom: 20px; }
+@media (max-width: 600px) {
+  .agenda__head { padding: 20px; }
+  .agenda__list { padding: 16px 12px 4px; }
+  .ag__row { grid-template-columns: 34px 1fr; gap: 8px; }
+  .ag__num { font-size: 28px; }
+  .ag__card { padding: 12px 14px; }
+  .ag__title { font-size: 17px; }
+  .agenda__bonus { margin: 8px 12px 16px; }
+}
+.agenda__note p { margin: 0; } .agenda__note { padding: 20px 24px; }
