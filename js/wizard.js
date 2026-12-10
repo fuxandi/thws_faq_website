@@ -1,7 +1,7 @@
 // Klick-Assistent auf der Startseite: Anliegen -> Folgefrage -> Antwort mit Aktionen
 {
   const CAL = 'https://calendly.com/prof_fuchs/sprechstunde';
-  const FORM = 'https://calendly.com/prof_fuchs/klausureinsicht_prof_fuchs';
+  const FORM = 'https://calendly.com/prof_fuchs/klausureinsicht-fur-die-leistungen-des-ws-2026-27';
   const APPLY = 'https://app.notion.com/p/1471472810d48357a38381fd93acc443';
   const VP = 'https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html';
   const t = (de, en) => ({ de, en });
