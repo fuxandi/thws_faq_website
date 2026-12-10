@@ -152,7 +152,7 @@ document.addEventListener('submit', function (e) {
   var rows = [['Nachname', v('nachname')], ['Vorname', v('vorname')], ['Matrikelnummer', v('matrikel')], ['E-Mail', v('email')],
     ['Art der Arbeit', v('art')], ['Fachsemester', v('fachsemester')], ['Studiengang', v('studiengang')],
     ['Erster Schwerpunkt', v('schwerpunkt1') || '–'], ['Zweiter Schwerpunkt', v('schwerpunkt2') || '–'],
-    ['Voraussichtliche Abgabe', v('abgabe')], ['Themenvorschlag', v('thema') || '–'], ['Anmerkungen', v('anmerkungen') || '–']];
+    ['Voraussichtlicher Start', v('start')], ['Themenvorschlag', v('thema') || '–'], ['Anmerkungen', v('anmerkungen') || '–']];
   var subject = 'Anmeldung Abschlussarbeit: ' + name;
   var key = f.getAttribute('data-key');
   if (!key) {
