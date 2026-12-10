@@ -27,7 +27,7 @@
           { l: t('Wie läuft die Betreuung?', 'How does supervision work?'), a: t('Grobe Zielstellung, Anmeldung, Exposé, Schreiben, Abgabe, Begutachtung und Verteidigung, begleitet vom Bachelor-Seminar. Ab Anmeldung empfehle ich 3 Monate, maximal 5.', 'Rough objective, registration, proposal, writing, submission, review and defense, accompanied by the bachelor seminar. From registration I recommend 3 months, max. 5.'), acts: [[t('Zur Betreuung', 'Supervision'), 'abschlussarbeiten/index.html#betreuung']] },
           { l: t('Welche Themen gehen?', 'Which topics work?'), a: t('Marketing, Vertrieb und Strategie, z. B. KI im Marketing, MarTech, Kundenverhalten oder Social Media. Gern mit einem Unternehmen als Praxispartner.', 'Marketing, sales and strategy, e.g. AI in marketing, MarTech, customer behavior or social media. A company partner is welcome.'), acts: [[t('Themenfelder ansehen', 'See topic areas'), 'abschlussarbeiten/index.html#anmeldung']] }
         ] },
-      { l: t('Vorlesungen & Moodle-Kurse', 'Courses & Moodle'), go: 'lehre/index.html' },
+      { l: t('Vorlesungen & Zugang zu E-Learning', 'Courses & e-learning access'), go: 'lehre/index.html' },
       { l: t('Infos zu den Schwerpunkten Marketing', 'About the marketing majors'), 
         q: t('Welcher Schwerpunkt interessiert Sie?', 'Which major interests you?'),
         opts: [
