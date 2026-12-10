@@ -532,3 +532,4 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .notice--open { background: #E6F4EC; border-color: #A9D8BC; border-left: 6px solid #2E9E5B; }
 .notice--open .notice__title { font-size: 20px; color: #1E6B3D; }
 .home__logo { display: block; width: 300px; max-width: 80%; height: auto; margin-top: 32px; opacity: .95; }
+.opt__badge { background: #D6E7FB; color: #1d4e9c; border: 1px solid #A9C9F0; }
