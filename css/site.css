@@ -835,3 +835,11 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 #wizard .opt__tag small { grid-column: 2; font-size: 11px; line-height: 1.15; display: block; }
 #wizard .opt__title { white-space: nowrap; }
 @media (max-width: 480px) { #wizard .opt__title { white-space: normal; } }
+/* Info-Pill (Klausureinsicht) ohne grünen Punkt, dezenter */
+#wizard .opt__tag--info { background: #fff; border: 0; box-shadow: inset 0 0 0 1.5px #C8DBF4; }
+#wizard .opt__tag--info i { display: none; }
+#wizard .opt__tag--info b { color: var(--ink-blue); }
+#wizard .opt__tag--info small { color: var(--blue); }
+/* alle Kacheln gleich hoch */
+#wizard .opt { min-height: 66px; box-sizing: border-box; }
+#wizard .opt__tag--info { grid-template-columns: auto; } #wizard .opt__tag--info small { grid-column: 1; }

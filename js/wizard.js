@@ -16,7 +16,7 @@
       { l: t('Sprechstunde buchen', 'Book office hours'), 
         a: t('Die Sprechstunde ist für persönliche Anliegen gedacht, die diese Seite nicht beantwortet. Schauen Sie bei Fragen zu Vorlesungen, Abschlussarbeiten oder Schwerpunkt bitte zuerst auf den jeweiligen Seiten nach.', 'Office hours are for personal matters this site does not answer. For questions on courses, theses or the major, please check the relevant pages first.'),
         acts: [[t('Sprechstunde buchen', 'Book office hours'), 'sprechstunde/index.html'], [t('Doch erst Vorlesungen ansehen', 'See courses first'), 'lehre/index.html']] },
-      { l: t('Klausureinsicht buchen', 'Book an exam review'), s: t('Nur einmal zu Beginn des Semesters', 'Only once, at the start of the semester'),
+      { l: t('Klausureinsicht buchen', 'Book an exam review'), b: t('Nur einmal', 'Only once'), bs: t('zu Semesterbeginn', 'at semester start'), bt: 'info',
         a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt (Raum S.3.11, Sanderring 8a, Würzburg) oder online; das gebe ich jeweils kurzfristig bekannt. Buchen Sie dafür direkt einen Termin.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office (room S.3.11, Sanderring 8a, Würzburg) or online; I announce this at short notice. Book a slot directly.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
       { sep: t('Informieren', 'Learn more') },
@@ -65,7 +65,7 @@
           + `</div><button type="button" class="link-change wz-restart">${L(t('Anderes Anliegen', 'Other request'))}</button>`;
       } else {
         html += `<div class="form-card__q">${L(node.q)}</div><div class="opt-list">`
-          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}</span>${o.b ? `<span class="opt__tag"><i></i><b>${L(o.b)}</b><small>${L(o.bs)}</small></span>` : ''}<span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
+          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}</span>${o.b ? `<span class="opt__tag${o.bt ? ' opt__tag--' + o.bt : ''}"><i></i><b>${L(o.b)}</b><small>${L(o.bs)}</small></span>` : ''}<span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
           + '</div>';
       }
       card.innerHTML = html;
