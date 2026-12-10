@@ -81,3 +81,25 @@ document.addEventListener('submit', function (e) {
   var body = 'Hallo Herr Fuchs,\n\nbitte schalten Sie mich für den eLearning-Kurs frei.\n\nKurs: ' + v('kurs') + '\nName: ' + v('name') + '\nMatrikelnummer: ' + v('matrikel') + (v('mail') ? '\nTHWS-E-Mail: ' + v('mail') : '') + '\n\nVielen Dank!';
   location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent('Zugang eLearning: ' + v('kurs')) + '&body=' + encodeURIComponent(body);
 });
+
+// Tabs (z. B. Abschlussarbeiten: Anmeldung / Betreuung), per #hash ansteuerbar
+(function () {
+  var tabs = document.querySelectorAll('[data-tab]');
+  if (!tabs.length) return;
+  function show(name, scroll) {
+    var ok = false;
+    document.querySelectorAll('[data-panel]').forEach(function (p) { var on = p.getAttribute('data-panel') === name; p.hidden = !on; ok = ok || on; });
+    if (!ok) return;
+    tabs.forEach(function (t) { var on = t.getAttribute('data-tab') === name; t.classList.toggle('is-active', on); t.setAttribute('aria-selected', String(on)); });
+    if (scroll) { var h = document.querySelector('.tabs'); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-tab], [data-tab-link]');
+    if (!a) return;
+    e.preventDefault();
+    var name = a.getAttribute('data-tab') || a.getAttribute('data-tab-link');
+    history.replaceState(null, '', '#' + name);
+    show(name, !!a.getAttribute('data-tab-link'));
+  });
+  show(location.hash.slice(1) || tabs[0].getAttribute('data-tab'), false);
+})();

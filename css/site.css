@@ -391,3 +391,14 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
 .field--row { margin-bottom: 0; }
 .field input { width: 100%; padding: 11px 13px; border: 1px solid var(--hairline-strong); border-radius: 10px; font-family: 'Roboto', sans-serif; color: var(--ink); background: #fff; }
+
+/* ---- Tabs ------------------------------------------------------------------ */
+.tabs { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-top: 32px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); border-radius: 14px; padding: 6px; scroll-margin-top: 90px; }
+.tab { padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 15.5px; color: var(--on-blue-1); transition: background .15s ease, color .15s ease; }
+.tab:hover { color: #fff; background: rgba(255,255,255,.1); }
+.tab.is-active { background: #fff; color: var(--blue); }
+.thesis-grid { margin-bottom: 8px; }
+.link-arrow { color: var(--blue); font-weight: 700; font-size: 16px; }
+.link-arrow:hover { text-decoration: underline; }
+.panel .btn--lg { margin-top: 6px; }
+@media (max-width: 520px) { .tab { padding: 10px 12px; font-size: 14.5px; } }
