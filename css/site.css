@@ -843,3 +843,8 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 /* alle Kacheln gleich hoch */
 #wizard .opt { min-height: 66px; box-sizing: border-box; }
 #wizard .opt__tag--info { grid-template-columns: auto; } #wizard .opt__tag--info small { grid-column: 1; }
+/* beide Pills gleich breit und hoch */
+#wizard .opt__tag { box-sizing: border-box; width: 138px; height: 40px; padding: 0 12px 0 10px; align-content: center; }
+#wizard .opt__tag--info { padding-left: 14px; }
+#wizard .opt__tag { justify-content: start; }
+#wizard .opt { min-height: 68px; }
