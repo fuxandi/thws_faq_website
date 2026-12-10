@@ -780,3 +780,13 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .sem__bar > span + span { background: var(--blue); color: #fff; }
 .sems__note { font-size: 14px; color: var(--muted); margin: 0 0 18px; }
 @media (max-width: 520px) { .sems { grid-template-columns: 1fr; } }
+.sems--en .sem { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.16); }
+.sems--en .sem__term { color: var(--cyan); }
+.sem__mod { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 15px; color: #fff; }
+.sem__box--sm { padding: 8px 10px; }
+.sem__box--sm .sem__t { font-size: 14px; }
+.sems--en .sem__box:not(.sem__box--lec) { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.14); color: #fff; }
+.sems--en .sem__box:not(.sem__box--lec) .sem__by { color: rgba(255,255,255,.65); }
+.sems--en .sem__box--lec { background: #fff; color: var(--ink-blue); box-shadow: 0 0 0 2px #5fd4f4; }
+.sems--en .sem__box--lec .sem__by { color: var(--blue); font-weight: 600; }
+.track--en .sems__note { color: rgba(255,255,255,.7); }
