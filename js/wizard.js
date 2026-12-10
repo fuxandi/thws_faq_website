@@ -20,7 +20,7 @@
         a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt (Raum S.3.11, Sanderring 8a, Würzburg) oder online; das gebe ich jeweils kurzfristig bekannt. Buchen Sie dafür direkt einen Termin.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office (room S.3.11, Sanderring 8a, Würzburg) or online; I announce this at short notice. Book a slot directly.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
       { sep: t('Informieren', 'Learn more') },
-      { l: t('Abschlussarbeiten (BA/MA)', 'Theses (BA/MA)'), b: t('Plätze frei', 'Places free'), bs: t('SoSe 2027', 'Summer 2027'), 
+      { l: t('Abschlussarbeiten (BA/MA)', 'Theses (BA/MA)'), b: t('Plätze frei', 'Places free'), bs: t('für SoSe 2027', 'for summer 2027'), 
         q: t('Was möchten Sie wissen?', 'What would you like to know?'),
         opts: [
           { l: t('Wie melde ich mich an?', 'How do I register?'), a: t('Keine formelle Bewerbung: Sie füllen ein Formular aus, eine erste Themenidee genügt. Einmal pro Semester gibt es eine Frist, alle bekommen am selben Tag Rückmeldung.', 'No formal application: you fill in a form; a first topic idea is enough. There is one deadline per semester and everyone hears back on the same day.'), acts: [[t('Zur Anmeldung', 'Registration'), 'abschlussarbeiten/index.html#anmeldung']] },
