@@ -23,16 +23,10 @@
         a: t('Im Grundstudium können Sie sich in den ersten drei Wochen selbst einschreiben, im Schwerpunkt trage ich Sie zu Semesterbeginn ein. Fehlt Ihnen danach noch der Zugang, schicken Sie mir einfach diese Angaben.', 'In the foundation course you can self-enrol in the first three weeks; in the major I enrol you at the start of the semester. If you still lack access, just send me these details.'),
         form: true, acts: [] },
       { l: t('Ihre Abschlussarbeit bei Prof. Fuchs', 'Your thesis with Prof. Fuchs'), s: t('Formular, keine Bewerbung nötig', 'Form, no formal application'),
-        a: t('Sie melden sich über ein kurzes Formular an, eine erste Themenidee genügt. Die Runde für das Sommersemester 2027 ist abgeschlossen; die nächste startet vor dem Wintersemester 2027/28.', 'You register via a short form; a first topic idea is enough. The round for summer semester 2027 is closed; the next opens ahead of winter semester 2027/28.'),
+        a: t('Sie melden sich über ein kurzes Formular an, eine erste Themenidee genügt. Für das Sommersemester 2027 gibt es noch freie Plätze.', 'You register via a short form; a first topic idea is enough. There are still places available for summer semester 2027.'),
         acts: [[t('Alles zur Anmeldung', 'All about registration'), 'abschlussarbeiten/index.html#anmeldung'], [t('Anmeldeformular', 'Registration form'), APPLY, 1]] },
       { sep: t('Informieren', 'Learn more') },
-      { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), s: t('Inhalte, Semester, Moodle', 'Content, semesters, Moodle'),
-        q: t('Welches Semester?', 'Which semester?'),
-        opts: [
-          { l: t('Wintersemester', 'Winter semester'), a: t('Digitales Marketing mit Projektgruppe, Sales Management / CRM, Marketing (Grundstudium), Principles of Marketing und das Bachelor-Seminar. Auf der Vorlesungsseite lesen Sie, was Sie in jeder Veranstaltung erwartet. Organisatorisches steht im jeweiligen Moodle-Kurs.', 'Digital Marketing with project group, Sales Management / CRM, Marketing (foundation), Principles of Marketing and the bachelor seminar. The courses page shows what to expect in each one. Organisational details are in the Moodle course.'), acts: [[t('Zu den Vorlesungen', 'See courses'), 'lehre/index.html#wintersemester'], [t('Vorlesungsplan', 'Timetable'), VP, 1]] },
-          { l: t('Sommersemester', 'Summer semester'), a: t('Marketing (Grundstudium), Marketingkommunikation, Markt- und Konsumforschung und das Bachelor-Seminar. Auf der Vorlesungsseite lesen Sie, was Sie in jeder Veranstaltung erwartet. Organisatorisches steht im jeweiligen Moodle-Kurs.', 'Marketing (foundation), Marketing Communications, Market and Consumer Research and the bachelor seminar. The courses page shows what to expect in each one. Organisational details are in the Moodle course.'), acts: [[t('Zu den Vorlesungen', 'See courses'), 'lehre/index.html#sommersemester'], [t('Vorlesungsplan', 'Timetable'), VP, 1]] },
-          { l: t('Ich komme nicht in Moodle', 'I cannot get into Moodle'), next: 'moodle' }
-        ] },
+      { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), s: t('Winter- und Sommersemester', 'Winter and summer semester'), go: 'lehre/index.html' },
       { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), s: t('Anmeldung und Betreuung', 'Registration and supervision'),
         q: t('Was möchten Sie wissen?', 'What would you like to know?'),
         opts: [

@@ -28,24 +28,19 @@
 </header>
 
 <main>
-<section class="subhero">
+<section class="subhero subhero--compact">
   <div class="wrap">
-    <div class="eyebrow eyebrow-line eyebrow--on-blue"><span class="de-only">Lehrveranstaltungen</span><span class="en-only">Courses</span></div>
-    <h1 class="display subhero__title"><span class="de-only">Was ich lehre.</span><span class="en-only">What I teach.</span></h1>
-    <p class="subhero__lead"><span class="de-only">Alle Veranstaltungen im Winter- und im Sommersemester. Klicken Sie auf eine Vorlesung, um zu sehen, was Sie erwartet. Termine und Räume stehen im <a href="https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html" target="_blank" rel="noopener">offiziellen Vorlesungsplan</a>.</span><span class="en-only">All courses in the winter and summer semester. Click a course to see what to expect. Dates and rooms are in the <a href="https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html" target="_blank" rel="noopener">official timetable</a>.</span></p>
-    <div class="jump">
-      <a class="btn btn--white btn--md" href="#wintersemester"><span class="de-only">Wintersemester</span><span class="en-only">Winter semester</span></a>
-      <a class="btn btn--ghost btn--md" href="#sommersemester"><span class="de-only">Sommersemester</span><span class="en-only">Summer semester</span></a>
+    <h1 class="subhero__title subhero__title--sm"><span class="de-only">Vorlesungen von Prof. Fuchs</span><span class="en-only">Courses by Prof. Fuchs</span></h1>
+    <div class="tabs" role="tablist">
+      <a class="tab is-active" role="tab" href="#wintersemester" data-tab="wintersemester"><span class="de-only">Wintersemester</span><span class="en-only">Winter semester</span></a>
+      <a class="tab" role="tab" href="#sommersemester" data-tab="sommersemester"><span class="de-only">Sommersemester</span><span class="en-only">Summer semester</span></a>
     </div>
   </div>
 </section>
 
-<section id="wintersemester" class="section section--paper">
+<section id="wintersemester" class="section section--paper simple simple--wide" data-panel="wintersemester">
   <div class="wrap">
-    <div class="term-head">
-      <h2 class="display term-head__title"><span class="de-only">Wintersemester</span><span class="en-only">Winter semester</span></h2>
-      <p class="term-head__note"><span class="de-only">Oktober bis Januar</span><span class="en-only">October to January</span></p>
-    </div>
+    <p class="term-hint"><span class="de-only">Oktober bis Januar · Kachel anklicken für die Kurzbeschreibung · Termine und Räume im <a href="https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html" target="_blank" rel="noopener">Vorlesungsplan</a></span><span class="en-only">October to January · click a tile for a short description · dates and rooms in the <a href="https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html" target="_blank" rel="noopener">timetable</a></span></p>
     <div class="cover-grid">
       <article class="ccard" id="digitales-marketing" role="button" tabindex="0" aria-haspopup="dialog">
         <div class="ccard__cover"><!-- Cover-Slide: <img src="../img/covers/digitales-marketing.webp" alt=""> statt des Platzhalters einsetzen --><div class="cover-ph"><span class="cover-ph__top"><span class="de-only">Wintersemester</span><span class="en-only">Winter semester</span></span><span class="cover-ph__title"><span class="de-only">Digitales Marketing mit Projektgruppe</span><span class="en-only">Digital Marketing with project group</span></span><span class="cover-ph__by">Prof. Dr. Andreas Fuchs · THWS</span></div></div>
@@ -131,12 +126,9 @@
   </div>
 </section>
 
-<section id="sommersemester" class="section">
+<section id="sommersemester" class="section section--paper simple simple--wide" data-panel="sommersemester" hidden>
   <div class="wrap">
-    <div class="term-head">
-      <h2 class="display term-head__title"><span class="de-only">Sommersemester</span><span class="en-only">Summer semester</span></h2>
-      <p class="term-head__note"><span class="de-only">März bis Juli</span><span class="en-only">March to July</span></p>
-    </div>
+    <p class="term-hint"><span class="de-only">März bis Juli · Kachel anklicken für die Kurzbeschreibung · Termine und Räume im <a href="https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html" target="_blank" rel="noopener">Vorlesungsplan</a></span><span class="en-only">March to July · click a tile for a short description · dates and rooms in the <a href="https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html" target="_blank" rel="noopener">timetable</a></span></p>
     <div class="cover-grid">
       <article class="ccard" id="marketing-grundstudium" role="button" tabindex="0" aria-haspopup="dialog">
         <div class="ccard__cover"><!-- Cover-Slide: <img src="../img/covers/marketing-grundstudium.webp" alt=""> statt des Platzhalters einsetzen --><div class="cover-ph cover-ph--c"><span class="cover-ph__top"><span class="de-only">Sommersemester</span><span class="en-only">Summer semester</span></span><span class="cover-ph__title"><span class="de-only">Marketing (Grundstudium)</span><span class="en-only">Marketing (foundation)</span></span><span class="cover-ph__by">Prof. Dr. Andreas Fuchs · THWS</span></div></div>
@@ -203,10 +195,11 @@
         </div>
       </article>
     </div>
-    <div class="cta-row">
-      <a class="btn btn--blue btn--lg" href="../index.html#sprechstunde"><span class="de-only">Fragen? Sprechstunde buchen</span><span class="en-only">Questions? Book office hours</span> <span aria-hidden="true">→</span></a>
-      <span class="cta-row__note"><span class="de-only">Zugang zu Moodle fehlt? Im <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">Anfrage-Formular</a> „Zugang eLearning“ wählen.</span><span class="en-only">No Moodle access? Choose “Access to eLearning” in my <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">request form</a>.</span></span>
-    </div>
+  </div>
+</section>
+<section class="section section--paper simple simple--wide lehre-foot">
+  <div class="wrap">
+    <p class="simple__note"><span class="de-only">Kein Zugang zum Moodle-Kurs? <a href="../sprechstunde/index.html#elearning">Kurzes Formular ausfüllen</a>. Offene Fragen zur Vorlesung? <a href="../sprechstunde/index.html">Sprechstunde buchen</a>.</span><span class="en-only">No access to the Moodle course? <a href="../sprechstunde/index.html#elearning">Fill in the short form</a>. Questions about a course? <a href="../sprechstunde/index.html">Book office hours</a>.</span></p>
   </div>
 </section>
 </main>

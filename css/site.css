@@ -498,3 +498,9 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
   .kpis { grid-template-columns: 1fr 1fr; }
   .stat-grid { grid-template-columns: 1fr; }
 }
+
+/* Vorlesungen: Tabs pro Semester */
+.simple--wide .wrap { max-width: 1120px; }
+.simple--wide + .lehre-foot .wrap, .lehre-foot .wrap { padding-top: 0; }
+.term-hint { margin: 0 0 24px; font-size: 15px; color: var(--muted); }
+.term-hint a, .lehre-foot a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
