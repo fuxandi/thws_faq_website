@@ -715,3 +715,40 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .prize__text { font-size: 15.5px; line-height: 1.55; color: var(--muted); margin-top: 4px; }
 .prize__more { margin-top: auto; padding-top: 8px; font-weight: 700; color: var(--blue); font-size: 14.5px; }
 @media (max-width: 640px) { .prize { grid-template-columns: 1fr; } .prize__img { min-height: 0; aspect-ratio: 4 / 3; } }
+
+/* ---- Newsletter: Menü-Highlight ---------------------------------------- */
+.nav-nl { display: inline-flex; flex-direction: column; line-height: 1.1; padding: 7px 14px 8px; border-radius: 12px; background: linear-gradient(135deg, #0f2e5e 0%, #1d4f9a 100%); color: #fff; box-shadow: 0 8px 20px -12px rgba(15,46,94,.7); transition: transform .15s ease, box-shadow .15s ease; text-decoration: none; }
+.nav-nl:hover { transform: translateY(-1px); box-shadow: 0 12px 24px -12px rgba(15,46,94,.85); color: #fff; }
+.nav-nl__k { font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #5fd4f4; }
+.nav-nl__t { font-family: 'Libre Franklin', sans-serif; font-size: 14px; font-weight: 800; white-space: nowrap; }
+.nav-nl.is-active { outline: 2px solid #5fd4f4; outline-offset: 2px; }
+.mobile-menu a.mob-nl { background: linear-gradient(135deg, #0f2e5e 0%, #1d4f9a 100%); color: #fff; border-radius: 12px; padding: 14px 16px; margin-top: 10px; border-bottom: none; }
+.mob-nl .nav-nl__k { margin-right: 6px; }
+@media (max-width: 1180px) { .nav .nav-link { font-size: 14px; } .nav { gap: 14px 16px; } }
+
+/* ---- Newsletter-Seite: Hero mit KPIs ----------------------------------- */
+.nlh { background: linear-gradient(135deg, #0f2e5e 0%, #16407f 55%, #1d4f9a 100%); color: #fff; }
+.nlh__grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 48px; align-items: start; padding-top: 72px; padding-bottom: 72px; }
+.nlh__title { font-weight: 900; font-size: clamp(40px, 6vw, 64px); line-height: .95; margin: 18px 0 18px; }
+.nlh__lead { font-size: 18px; line-height: 1.6; color: rgba(255,255,255,.85); margin: 0 0 28px; max-width: 560px; }
+.nlh__kpis { list-style: none; padding: 0; margin: 0 0 28px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 560px; }
+.nlh__kpis li { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 14px; padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 4px; }
+.nlh__kpis strong { font-family: 'Libre Franklin', sans-serif; font-weight: 900; font-size: clamp(22px, 2.6vw, 30px); line-height: 1; }
+.nlh__kpis li > span { font-size: 13.5px; color: rgba(255,255,255,.72); }
+.nlh__deal { max-width: 560px; border-left: 3px solid #5fd4f4; padding: 4px 0 4px 18px; }
+.nlh__price { font-size: 14px; color: rgba(255,255,255,.6); }
+.nlh__free { display: block; font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 22px; color: #5fd4f4; margin: 4px 0 6px; }
+.nlh__deal p { margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,.82); }
+.nlh__card { background: #fff; color: var(--ink); border-radius: 20px; padding: 28px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.55); }
+.nlh__card .simple__h { margin-top: 0; }
+.nlh__card .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+.nlh__card .btn { width: 100%; justify-content: center; }
+.arts-section--top { padding-top: 56px; }
+@media (max-width: 900px) {
+  .nlh__grid { grid-template-columns: 1fr; gap: 32px; padding-top: 48px; padding-bottom: 48px; }
+  .nlh__kpis { gap: 8px; } .nlh__kpis li { padding: 12px; }
+}
+@media (max-width: 640px) { .nav .nav-nl { display: none; } }
+.nav .nav-link { white-space: nowrap; }
+@media (min-width: 981px) and (max-width: 1240px) { .nav { gap: 12px 14px; } .nav .nav-link { font-size: 13.5px; } .nav-nl { padding: 6px 11px 7px; } .nav-nl__t { font-size: 13px; } }
+@media (min-width: 981px) and (max-width: 1240px) { .brand__sub { display: none; } }
