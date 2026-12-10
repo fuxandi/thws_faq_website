@@ -513,3 +513,5 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 @media (max-width: 760px) { .cal-embed, .cal-embed iframe { min-height: 1000px; height: 1000px; } }
 .cal-direct { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
 .cal-direct a { color: var(--blue); text-decoration: underline; }
+.course-dialog__cover:has(> img) { aspect-ratio: 16 / 9; background: #fff; }
+.ccard__cover img, .course-dialog__cover img { object-fit: cover; object-position: center; }
