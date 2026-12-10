@@ -37,7 +37,7 @@
           { l: t('Ich bin unsicher', 'I am not sure'), a: t('Beide führen ins moderne Marketing; der englische Major bringt zusätzlich Vertrieb und internationale Kommilitonen. Der Vergleich auf der Seite hilft bei der Entscheidung.', 'Both lead into modern marketing; the English major adds sales and international classmates. The comparison on the page helps you decide.'), acts: [[t('Zum Vergleich', 'Comparison'), 'schwerpunkt/index.html']] }
         ] },
       { l: t('Newsletter Future of Marketing', 'Newsletter Future of Marketing'), s: t('Premium-Inhalte gratis für Studierende', 'Premium content free for students'), go: 'newsletter/index.html' },
-      { l: t('Infos zu Prof. Fuchs', 'About Prof. Fuchs'), s: t('Werdegang, Forschung, Bücher', 'Background, research, books'), go: 'ueber-mich/index.html' }
+      { l: t('Vita Prof. Dr. Andreas Fuchs', 'CV Prof. Dr. Andreas Fuchs'), s: t('Werdegang, Forschung, Bücher', 'Background, research, books'), go: 'ueber-mich/index.html' }
     ]
   };
 
