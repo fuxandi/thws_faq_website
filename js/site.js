@@ -29,7 +29,7 @@
   var loadBtn = document.getElementById('booking-load');
   if (loadBtn) loadBtn.addEventListener('click', function () {
     var f = document.createElement('iframe');
-    f.src = 'https://calendly.com/d/g7p-6k5-4mf?embed_type=Inline&embed_domain=' + encodeURIComponent(location.hostname || 'professor.futureofmarketing.de');
+    f.src = 'https://calendly.com/prof_fuchs/sprechstunde?embed_type=Inline&embed_domain=' + encodeURIComponent(location.hostname || 'professor.futureofmarketing.de');
     f.title = 'Terminbuchung Calendly';
     f.loading = 'lazy';
     var e = document.getElementById('booking-embed');

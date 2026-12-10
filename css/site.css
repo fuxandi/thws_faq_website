@@ -335,3 +335,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .course-dialog__close:hover { background: #fff; }
 @media (max-width: 980px) { .cover-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 620px) { .cover-grid { grid-template-columns: 1fr; } .course-dialog__body { padding: 22px; } }
+.booking-intro { font-size: 16px; line-height: 1.55; color: var(--muted); margin: 0 0 20px; }
+.booking__lead a { color: #fff; text-decoration: underline; }
+.cta-row__note a { color: var(--blue); font-weight: 600; }
