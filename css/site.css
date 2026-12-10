@@ -801,3 +801,16 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .sem__box--sm .sem__avs img { width: 28px; height: 28px; }
 .sems--en .sem__avs img { box-shadow: 0 0 0 2px rgba(255,255,255,.5); }
 .sems--en .sem__box--lec .sem__avs img { box-shadow: 0 0 0 2px #5fd4f4; }
+/* ---- Schwerpunkt: Entscheidungshilfe ------------------------------------ */
+.pick { margin: 0 0 28px; }
+.pick__q { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 20px; color: #fff; margin-bottom: 14px; }
+.pick__opts { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: stretch; }
+.pick__opt { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 18px 20px; color: #fff; }
+.pick__opt--deep { background: #fff; color: var(--ink); border-color: #fff; }
+.pick__k { display: block; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--cyan); margin-bottom: 4px; }
+.pick__opt--deep .pick__k { color: var(--blue); }
+.pick__opt strong { display: block; font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 18px; margin-bottom: 6px; }
+.pick__opt p { margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,.8); }
+.pick__opt--deep p { color: var(--muted); }
+.pick__or { align-self: center; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.6); }
+@media (max-width: 760px) { .pick__opts { grid-template-columns: 1fr; } .pick__or { justify-self: center; } }
