@@ -849,3 +849,7 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 #wizard .opt__tag { justify-content: start; }
 #wizard .opt { min-height: 68px; }
 .wz-answer strong { font-weight: 700; color: var(--ink-blue); background: linear-gradient(transparent 58%, rgba(95,212,244,.35) 58%); padding: 0 1px; }
+/* Preis-Badges */
+.prize__badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
+.prize__badges .prize__badge { margin-bottom: 0; }
+.prize__badge--top { background: #0f2e5e; color: #fff; border-color: #0f2e5e; }
