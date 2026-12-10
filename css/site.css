@@ -560,3 +560,4 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 /* Calendly ohne eigenen Rahmen: Calendly bringt seine Karte selbst mit */
 .cal-embed:has(iframe) { background: transparent; border: 0; border-radius: 0; overflow: visible; }
 .cal-embed:has(iframe) .cal-embed__fallback { display: none; }
+.cal-embed:has(iframe) { background: #fff; border-radius: 16px; overflow: hidden; }
