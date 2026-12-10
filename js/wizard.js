@@ -22,7 +22,7 @@
       { l: t('Zugang eLearning', 'Access to eLearning'), s: t('Kurzes Formular, kein Termin', 'Short form, no appointment'), id: 'moodle',
         a: t('Im Grundstudium können Sie sich in den ersten drei Wochen selbst einschreiben, im Schwerpunkt trage ich Sie zu Semesterbeginn ein. Fehlt Ihnen danach noch der Zugang, schicken Sie mir einfach diese Angaben.', 'In the foundation course you can self-enrol in the first three weeks; in the major I enrol you at the start of the semester. If you still lack access, just send me these details.'),
         form: true, acts: [] },
-      { l: t('Ihre Abschlussarbeit bei Prof. Fuchs', 'Your thesis with Prof. Fuchs'), s: t('Formular, keine Bewerbung nötig', 'Form, no formal application'),
+      { l: t('Ihre Abschlussarbeit bei Prof. Fuchs', 'Your thesis with Prof. Fuchs'), s: t('Noch freie Plätze fürs Sommersemester 2027', 'Places still available for summer semester 2027'),
         a: t('Sie melden sich über ein kurzes Formular an, eine erste Themenidee genügt. Für das Sommersemester 2027 gibt es noch freie Plätze.', 'You register via a short form; a first topic idea is enough. There are still places available for summer semester 2027.'),
         acts: [[t('Alles zur Anmeldung', 'All about registration'), 'abschlussarbeiten/index.html#anmeldung'], [t('Anmeldeformular', 'Registration form'), APPLY, 1]] },
       { sep: t('Informieren', 'Learn more') },
