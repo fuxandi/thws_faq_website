@@ -10,7 +10,7 @@
 
   // Knoten: q = Frage, opts = Auswahl; Endknoten: a = Antwort, acts = [label, href, extern?]
   const TREE = {
-    q: t('Was möchten Sie wissen?', 'What would you like to know?'),
+    q: t('Wie kann ich Ihnen helfen?', 'What can I help you with?'),
     opts: [
       { sep: t('Termin oder Anfrage', 'Appointment or request') },
       { l: t('Sprechstunde', 'Office hours'), s: t('Persönliches Anliegen', 'Personal matter'),
@@ -58,7 +58,7 @@
     const render = () => {
       const node = path.length ? path[path.length - 1] : TREE;
       const crumbs = path.map(p => `<span class="wz-chip">${L(p.l)}</span>`).join('<span class="wz-sep">›</span>');
-      let html = `<div class="wz-top"><span class="form-card__kicker">${path.length ? crumbs : L(t('Was möchten Sie wissen?', 'What would you like to know?'))}</span>`
+      let html = `<div class="wz-top"><span class="form-card__kicker">${path.length ? crumbs : L(t('Wie kann ich Ihnen helfen?', 'What can I help you with?'))}</span>`
         + (path.length ? `<button type="button" class="link-change wz-back">← ${L(t('Zurück', 'Back'))}</button>` : '') + '</div>';
       if (node.a) {
         html += `<p class="wz-answer">${L(node.a)}</p>` + (node.form ? ACCESS_FORM : '') + `<div class="wz-acts">`
