@@ -797,3 +797,7 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .sem__box--lec .sem__avs img { box-shadow: 0 0 0 2px #1d4f9a; }
 .sem__people .sem__by { font-size: 11.5px; line-height: 1.35; }
 .sem__people .sem__by { white-space: nowrap; }
+.sem__box--sm .sem__people { margin-top: 6px; gap: 8px; }
+.sem__box--sm .sem__avs img { width: 28px; height: 28px; }
+.sems--en .sem__avs img { box-shadow: 0 0 0 2px rgba(255,255,255,.5); }
+.sems--en .sem__box--lec .sem__avs img { box-shadow: 0 0 0 2px #5fd4f4; }
