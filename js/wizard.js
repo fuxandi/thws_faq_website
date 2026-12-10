@@ -20,7 +20,6 @@
         a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
       { sep: t('Informieren', 'Learn more') },
-      { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), s: t('Winter- und Sommersemester', 'Winter and summer semester'), go: 'lehre/index.html' },
       { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), s: t('Anmeldung und Betreuung', 'Registration and supervision'),
         q: t('Was möchten Sie wissen?', 'What would you like to know?'),
         opts: [
@@ -28,6 +27,7 @@
           { l: t('Wie läuft die Betreuung?', 'How does supervision work?'), a: t('Von der Zusage über das erste Gespräch, Exposé und Anmeldung bis zur Defense, begleitet vom Bachelor-Seminar. Ab Anmeldung haben Sie fünf Monate.', 'From acceptance via the first meeting, proposal and registration to the defense, accompanied by the bachelor seminar. From registration you have five months.'), acts: [[t('Zur Betreuung', 'Supervision'), 'abschlussarbeiten/index.html#betreuung']] },
           { l: t('Welche Themen gehen?', 'Which topics work?'), a: t('Marketing, Vertrieb und Strategie, z. B. KI im Marketing, MarTech, Kundenverhalten oder Social Media. Gern mit einem Unternehmen als Praxispartner.', 'Marketing, sales and strategy, e.g. AI in marketing, MarTech, customer behavior or social media. A company partner is welcome.'), acts: [[t('Themenfelder ansehen', 'See topic areas'), 'abschlussarbeiten/index.html#anmeldung']] }
         ] },
+      { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), s: t('Winter- und Sommersemester', 'Winter and summer semester'), go: 'lehre/index.html' },
       { l: t('Infos zu den Schwerpunkten Marketing', 'About the marketing majors'), s: t('Auf Deutsch oder Englisch', 'In German or English'),
         q: t('Welcher Schwerpunkt interessiert Sie?', 'Which major interests you?'),
         opts: [
