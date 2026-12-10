@@ -541,3 +541,9 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 }
 @media (max-width: 520px) { .form-card { padding: 22px 18px; } .places-pill { font-size: 15px; } }
 @media (max-width: 900px) { .about__photo { max-width: 260px; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 20%; border-radius: 50%; margin: 0 auto; display: block; height: auto; } }
+.cal-embed__fallback { flex-direction: column; gap: 18px; font-size: 16px; }
+.cal-embed__fallback p { margin: 0; }
+.cal-embed__fallback a.btn { color: #fff; text-decoration: none; }
+.cal-embed--preview, .cal-embed--preview { min-height: 260px; }
+.cal-embed__fallback a.btn { margin-top: 18px; }
+.cal-embed.cal-embed--preview { min-height: 260px !important; height: auto; }

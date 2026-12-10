@@ -110,6 +110,8 @@ function loadCal() {
   document.querySelectorAll('.cal-embed[data-cal]').forEach(function (box) {
     if (box.dataset.loaded || box.closest('[hidden]')) return;
     box.dataset.loaded = '1';
+    // In der Claude-Vorschau sind fremde Frames gesperrt: dort nur den Button zeigen
+    if (/claude|frame\.localhost/.test(location.hostname)) { box.classList.add('cal-embed--preview'); return; }
     var f = document.createElement('iframe');
     f.src = box.getAttribute('data-cal') + '?embed_type=Inline&hide_gdpr_banner=1&primary_color=1d4e9c&embed_domain=' + encodeURIComponent(location.hostname || 'professor.futureofmarketing.de');
     f.title = 'Terminbuchung (Calendly)';
