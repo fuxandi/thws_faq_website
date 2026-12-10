@@ -12,38 +12,39 @@
   const TREE = {
     q: t('Was möchten Sie wissen?', 'What would you like to know?'),
     opts: [
-      { l: t('Meine Vorlesungen', 'My courses'), s: t('Inhalte, Semester, Moodle', 'Content, semesters, Moodle'),
+      { sep: t('Termin oder Anfrage', 'Appointment or request') },
+      { l: t('Sprechstunde', 'Office hours'), s: t('Persönliches Anliegen', 'Personal matter'),
+        a: t('Die Sprechstunde ist für persönliche Anliegen gedacht, die diese Seite nicht beantwortet. Schauen Sie bei Fragen zu Vorlesungen, Abschlussarbeiten oder Schwerpunkt bitte zuerst auf den jeweiligen Seiten nach.', 'Office hours are for personal matters this site does not answer. For questions on courses, theses or the major, please check the relevant pages first.'),
+        acts: [[t('Sprechstunde buchen', 'Book office hours'), 'sprechstunde/index.html'], [t('Doch erst Vorlesungen ansehen', 'See courses first'), 'lehre/index.html']] },
+      { l: t('Klausureinsicht', 'Post-exam review'), s: t('Ihre Klausur ansehen', 'Review your exam'),
+        a: t('Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
+        acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
+      { l: t('Zugang eLearning', 'Access to eLearning'), s: t('Kurzes Formular, kein Termin', 'Short form, no appointment'), id: 'moodle',
+        a: t('Im Grundstudium können Sie sich in den ersten drei Wochen selbst einschreiben, im Schwerpunkt trage ich Sie zu Semesterbeginn ein. Fehlt Ihnen danach noch der Zugang, schicken Sie mir einfach diese Angaben.', 'In the foundation course you can self-enrol in the first three weeks; in the major I enrol you at the start of the semester. If you still lack access, just send me these details.'),
+        form: true, acts: [] },
+      { sep: t('Informieren', 'Learn more') },
+      { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), s: t('Inhalte, Semester, Moodle', 'Content, semesters, Moodle'),
         q: t('Welches Semester?', 'Which semester?'),
         opts: [
           { l: t('Wintersemester', 'Winter semester'), a: t('Digitales Marketing mit Projektgruppe, Sales Management / CRM, Marketing (Grundstudium), Principles of Marketing und das Bachelor-Seminar. Auf der Vorlesungsseite lesen Sie, was Sie in jeder Veranstaltung erwartet. Organisatorisches steht im jeweiligen Moodle-Kurs.', 'Digital Marketing with project group, Sales Management / CRM, Marketing (foundation), Principles of Marketing and the bachelor seminar. The courses page shows what to expect in each one. Organisational details are in the Moodle course.'), acts: [[t('Zu den Vorlesungen', 'See courses'), 'lehre/index.html#wintersemester'], [t('Vorlesungsplan', 'Timetable'), VP, 1]] },
           { l: t('Sommersemester', 'Summer semester'), a: t('Marketing (Grundstudium), Marketingkommunikation, Markt- und Konsumforschung und das Bachelor-Seminar. Auf der Vorlesungsseite lesen Sie, was Sie in jeder Veranstaltung erwartet. Organisatorisches steht im jeweiligen Moodle-Kurs.', 'Marketing (foundation), Marketing Communications, Market and Consumer Research and the bachelor seminar. The courses page shows what to expect in each one. Organisational details are in the Moodle course.'), acts: [[t('Zu den Vorlesungen', 'See courses'), 'lehre/index.html#sommersemester'], [t('Vorlesungsplan', 'Timetable'), VP, 1]] },
           { l: t('Ich komme nicht in Moodle', 'I cannot get into Moodle'), next: 'moodle' }
         ] },
-      { l: t('Abschlussarbeit bei mir', 'Thesis with me'), s: t('Wie Sie einen Platz bekommen', 'How to get a spot'),
+      { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), s: t('Wie Sie einen Platz bekommen', 'How to get a spot'),
         q: t('Wo stehen Sie gerade?', 'Where are you right now?'),
         opts: [
           { l: t('Ich überlege, bei Ihnen zu schreiben', 'I am considering writing with you'), a: t('Ich betreue Arbeiten in Marketing, Vertrieb und Strategie, z. B. zu KI, MarTech oder Kundenverhalten. Auf der Seite finden Sie Themenfelder, den Ablauf und ausgezeichnete Arbeiten als Beispiel.', 'I supervise theses in marketing, sales and strategy, e.g. on AI, MarTech or customer behavior. The page shows topic areas, the process and award-winning examples.'), acts: [[t('Themen und Ablauf', 'Topics and process'), 'abschlussarbeiten/index.html']] },
           { l: t('Ich möchte mich bewerben', 'I want to apply'), a: t('Bewerbungen laufen einmal pro Semester über ein Formular, mit einer ersten Themenidee. Die Runde für das Sommersemester 2027 ist abgeschlossen; die nächste startet vor dem Wintersemester 2027/28.', 'Applications run once per semester via a form, with a first topic idea. The round for summer semester 2027 is closed; the next opens ahead of winter semester 2027/28.'), acts: [[t('So läuft die Bewerbung', 'How applying works'), 'abschlussarbeiten/index.html'], [t('Bewerbungsformular', 'Application form'), APPLY, 1]] },
           { l: t('Ich bin schon angenommen', 'I have been accepted'), a: t('Glückwunsch! Lesen Sie den Ablauf von Exposé bis Defense. Für das erste Gespräch zu Ihrer Zielstellung buchen Sie dann einen Termin.', 'Congratulations! Read the process from proposal to defense. Then book a slot for our first talk about your objective.'), acts: [[t('Ablauf lesen', 'Read the process'), 'abschlussarbeiten/index.html'], [t('Ersten Termin buchen', 'Book first meeting'), 'sprechstunde/index.html']] }
         ] },
-      { l: t('Schwerpunkt Marketing', 'Marketing major'), s: t('Auf Deutsch oder Englisch', 'In German or English'),
+      { l: t('Infos zum Schwerpunkt Marketing', 'About the marketing major'), s: t('Auf Deutsch oder Englisch', 'In German or English'),
         q: t('Welche Variante interessiert Sie?', 'Which version interests you?'),
         opts: [
           { l: t('Auf Deutsch', 'In German'), a: t('Der deutsche Schwerpunkt Marketing: modernes Marketing mit KI, MarTech und Agentic Marketing, dazu Praxisprojekte mit Unternehmen aus der Region.', 'The German marketing major: modern marketing with AI, MarTech and agentic marketing, plus hands-on projects with regional companies.'), acts: [[t('Mehr zum Schwerpunkt', 'More on the major'), 'schwerpunkt/index.html']] },
           { l: t('Auf Englisch', 'In English'), a: t('Marketing & Sales Management: Marketing- und Vertriebsmanagement auf Englisch, mit internationalen Dual-Degree-Studierenden.', 'Marketing & Sales Management: marketing and sales management in English, with international dual-degree students.'), acts: [[t('Mehr zum Major', 'More on the major'), 'schwerpunkt/index.html']] },
           { l: t('Ich bin unsicher', 'I am not sure'), a: t('Beide führen ins moderne Marketing; der englische Major bringt zusätzlich Vertrieb und internationale Kommilitonen. Der Vergleich auf der Seite hilft bei der Entscheidung.', 'Both lead into modern marketing; the English major adds sales and international classmates. The comparison on the page helps you decide.'), acts: [[t('Zum Vergleich', 'Comparison'), 'schwerpunkt/index.html']] }
         ] },
-      { l: t('Wer ich bin', 'Who I am'), s: t('Werdegang, Forschung, Bücher', 'Background, research, books'), go: 'ueber-mich/index.html' },
-      { sep: t('Termin nötig?', 'Need an appointment?') },
-      { l: t('Zugang eLearning', 'Access to eLearning'), s: t('Kurzes Formular, kein Termin', 'Short form, no appointment'), id: 'moodle',
-        a: t('Im Grundstudium können Sie sich in den ersten drei Wochen selbst einschreiben, im Schwerpunkt trage ich Sie zu Semesterbeginn ein. Fehlt Ihnen danach noch der Zugang, schicken Sie mir einfach diese Angaben.', 'In the foundation course you can self-enrol in the first three weeks; in the major I enrol you at the start of the semester. If you still lack access, just send me these details.'),
-        form: true, acts: [] },
-      { l: t('Klausureinsicht', 'Post-exam review'), s: t('Ihre Klausur ansehen', 'Review your exam'),
-        a: t('Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
-        acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
-      { l: t('Allgemeine Sprechstunde', 'General office hours'), s: t('Persönliches Anliegen', 'Personal matter'),
-        a: t('Die Sprechstunde ist für persönliche Anliegen gedacht, die diese Seite nicht beantwortet. Schauen Sie bei Fragen zu Vorlesungen, Abschlussarbeiten oder Schwerpunkt bitte zuerst auf den jeweiligen Seiten nach.', 'Office hours are for personal matters this site does not answer. For questions on courses, theses or the major, please check the relevant pages first.'),
-        acts: [[t('Sprechstunde buchen', 'Book office hours'), 'sprechstunde/index.html'], [t('Doch erst Vorlesungen ansehen', 'See courses first'), 'lehre/index.html']] }
+      { l: t('Infos zu Prof. Fuchs', 'About Prof. Fuchs'), s: t('Werdegang, Forschung, Bücher', 'Background, research, books'), go: 'ueber-mich/index.html' }
     ]
   };
 
