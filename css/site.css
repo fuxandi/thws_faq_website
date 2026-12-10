@@ -790,3 +790,10 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .sems--en .sem__box--lec { background: #fff; color: var(--ink-blue); box-shadow: 0 0 0 2px #5fd4f4; }
 .sems--en .sem__box--lec .sem__by { color: var(--blue); font-weight: 600; }
 .track--en .sems__note { color: rgba(255,255,255,.7); }
+.sem__people { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.sem__avs { display: flex; flex: none; }
+.sem__avs img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px #fff; background: #dce6f4; }
+.sem__avs img + img { margin-left: -10px; }
+.sem__box--lec .sem__avs img { box-shadow: 0 0 0 2px #1d4f9a; }
+.sem__people .sem__by { font-size: 11.5px; line-height: 1.35; }
+.sem__people .sem__by { white-space: nowrap; }
