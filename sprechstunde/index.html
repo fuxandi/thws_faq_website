@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sprechstunde · Prof. Dr. Andreas Fuchs</title>
-<meta name="claude:search" content="Unterseite zur Sprechstunde mit eingebetteter Calendly-Terminbuchung sowie Infos zu Klausureinsicht und Moodle-Zugang. Website eines Marketing-Professors für Studierende der THWS mit blauem Design, Menüleiste und DE/EN-Umschalter.">
+<meta name="claude:search" content="Unterseite zur Sprechstunde: allgemeine Sprechstunde und Klausureinsicht mit eingebettetem Calendly, eLearning-Zugang per Kurzformular. Website eines Marketing-Professors für Studierende der THWS mit blauem Design, Menüleiste und DE/EN-Umschalter.">
 <meta name="description" content="Sprechstunde bei Prof. Dr. Andreas Fuchs (THWS) direkt online buchen, dazu Klausureinsicht und eLearning-Zugang.">
 <meta name="theme-color" content="#1D4E9C">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -27,46 +27,36 @@
 </header>
 
 <main>
-<section class="section section--blue">
+<section class="subhero subhero--compact">
   <div class="wrap">
-    <div class="booking">
-      <div>
-        <div class="eyebrow eyebrow-line eyebrow--on-blue"><span class="de-only">Sprechstunde</span><span class="en-only">Office hours</span></div>
-        <h1 class="display booking__title"><span class="de-only">Termin in zwei Klicks.</span><span class="en-only">Book in two clicks.</span></h1>
-        <p class="booking__lead"><span class="de-only">Termine buchen Sie direkt hier auf der Seite. Für Klausureinsicht, Zugang zu eLearning oder andere Anliegen nutzen Sie mein <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">Anfrage-Formular ↗</a>.</span><span class="en-only">Book a slot right here on this page. For post-exam reviews, eLearning access or other requests, use my <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">request form ↗</a>.</span></p>
-        <ul class="booking__facts">
-          <li><span class="de-only"><strong>Bitte vorbereiten:</strong> Ihre Frage in ein, zwei Sätzen, bei Abschlussarbeiten Thema und Stand.</span><span class="en-only"><strong>Please prepare:</strong> your question in one or two sentences; for theses, your topic and progress.</span></li>
-          <li><span class="de-only"><strong>Büro:</strong> Raum S.3.11, Sanderring 8a, 97070 Würzburg</span><span class="en-only"><strong>Office:</strong> room S.3.11, Sanderring 8a, 97070 Würzburg</span></li>
-          <li><span class="de-only"><strong>Auf Deutsch oder Englisch,</strong> ganz wie Sie möchten.</span><span class="en-only"><strong>In German or English,</strong> whichever you prefer.</span></li>
-        </ul>
-        <a class="btn btn--white btn--lg" href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener"><span class="de-only">Termin buchen</span><span class="en-only">Book a slot</span> <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="form-card" id="booking-card">
-        <div class="booking-consent" id="booking-consent">
-          <div class="form-card__kicker"><span class="de-only">Termin buchen</span><span class="en-only">Book a slot</span></div>
-          <div class="form-card__q"><span class="de-only">Sprechstunde</span><span class="en-only">Office hours</span></div>
-          <p class="booking-intro"><span class="de-only">Wählen Sie direkt hier einen freien Termin in meiner Sprechstunde, auf Deutsch oder Englisch.</span><span class="en-only">Pick a free slot in my office hours right here, in German or English.</span></p>
-          <button type="button" class="btn btn--blue btn--lg booking-load" id="booking-load"><span class="de-only">Freie Termine anzeigen</span><span class="en-only">Show free slots</span> <span aria-hidden="true">→</span></button>
-          <p class="form-card__foot"><span class="de-only">Mit dem Klick wird der Buchungskalender von Calendly geladen; dabei gelten die <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener">Datenschutzhinweise von Calendly</a>. Lieber in neuem Tab? <a href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener">Direkt zu Calendly ↗</a></span><span class="en-only">Clicking loads Calendly's booking calendar; <a href="https://calendly.com/legal/privacy-notice" target="_blank" rel="noopener">Calendly's privacy notice</a> applies. Prefer a new tab? <a href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener">Go to Calendly ↗</a></span></p>
-        </div>
-        <div class="booking-embed" id="booking-embed" hidden></div>
-      </div>
+    <h1 class="subhero__title subhero__title--sm"><span class="de-only">Sprechstunde bei Prof. Fuchs</span><span class="en-only">Office hours with Prof. Fuchs</span></h1>
+    <div class="tabs" role="tablist">
+      <a class="tab is-active" role="tab" href="#termin" data-tab="termin"><span class="de-only">Allgemeine Sprechstunde</span><span class="en-only">Office hours</span></a>
+      <a class="tab" role="tab" href="#klausureinsicht" data-tab="klausureinsicht"><span class="de-only">Klausureinsicht</span><span class="en-only">Exam review</span></a>
+      <a class="tab" role="tab" href="#elearning" data-tab="elearning"><span class="de-only">Zugang eLearning</span><span class="en-only">eLearning access</span></a>
     </div>
   </div>
 </section>
-<section class="section section--paper">
+
+<section class="section section--paper simple simple--wide" data-panel="termin" id="termin">
   <div class="wrap">
-    <div class="lead-block"><div class="eyebrow lead-block__eyebrow"><span class="de-only">Weitere Anliegen</span><span class="en-only">Other requests</span></div><h2 class="display lead-block__title"><span class="de-only">Klausureinsicht und eLearning.</span><span class="en-only">Exam review and eLearning.</span></h2></div>
-    <div class="course-list">
-      <article class="course" id="klausureinsicht">
-        <h3 class="course__title"><span class="de-only">Klausureinsicht</span><span class="en-only">Post-exam review</span></h3>
-        <p class="course__text"><span class="de-only">Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin über mein Anfrage-Formular und wählen Sie „Klausureinsicht“.</span><span class="en-only">Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot via my request form and choose “Post-exam review”.</span></p>
-        <div class="cta-row" style="margin-top:12px"><a class="btn btn--blue btn--md" href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener"><span class="de-only">Termin für Klausureinsicht</span><span class="en-only">Book a review</span> ↗</a></div>
-      </article>
-      <article class="course" id="elearning">
-        <h3 class="course__title"><span class="de-only">Zugang zu eLearning (Moodle)</span><span class="en-only">Access to eLearning (Moodle)</span></h3>
-        <p class="course__text"><span class="de-only">Dafür brauchen Sie keinen Termin. Im Grundstudium können Sie sich in den ersten drei Wochen selbst einschreiben, im Schwerpunkt trage ich Sie zu Semesterbeginn ein. Fehlt Ihnen danach noch der Zugang, schicken Sie mir diese Angaben:</span><span class="en-only">No appointment needed. In the foundation course you can self-enrol in the first three weeks; in the major I enrol you at the start of the semester. If you still lack access, send me these details:</span></p>
-        <form class="access-form" novalidate>
+    <p class="term-hint"><span class="de-only">Für alle persönlichen Anliegen, zum Beispiel zur Besprechung Ihrer Bachelor- oder Masterarbeit. Einfach einen freien Termin wählen.</span><span class="en-only">For any personal matter, for example to discuss your bachelor or master thesis. Just pick a free slot.</span></p>
+    <div class="cal-embed" data-cal="https://calendly.com/prof_fuchs/sprechstunde"><p class="cal-embed__fallback"><span class="de-only">Der Kalender lädt … Falls nicht, öffnen Sie ihn <a href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener">direkt bei Calendly</a>.</span><span class="en-only">Loading the calendar … If it does not appear, open it <a href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener">directly on Calendly</a>.</span></p></div><p class="cal-direct"><span class="de-only">Kalender wird nicht angezeigt? <a href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener">Direkt bei Calendly öffnen ↗</a></span><span class="en-only">Calendar not showing? <a href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener">Open it on Calendly ↗</a></span></p>
+  </div>
+</section>
+
+<section class="section section--paper simple simple--wide" data-panel="klausureinsicht" id="klausureinsicht" hidden>
+  <div class="wrap">
+    <p class="term-hint"><span class="de-only">Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Wählen Sie im Kalender „Klausureinsicht“.</span><span class="en-only">Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Choose “Post-exam review” in the calendar.</span></p>
+    <div class="cal-embed" data-cal="https://calendly.com/d/g7p-6k5-4mf"><p class="cal-embed__fallback"><span class="de-only">Der Kalender lädt … Falls nicht, öffnen Sie ihn <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">direkt bei Calendly</a>.</span><span class="en-only">Loading the calendar … If it does not appear, open it <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">directly on Calendly</a>.</span></p></div><p class="cal-direct"><span class="de-only">Kalender wird nicht angezeigt? <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">Direkt bei Calendly öffnen ↗</a></span><span class="en-only">Calendar not showing? <a href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener">Open it on Calendly ↗</a></span></p>
+  </div>
+</section>
+
+<section class="section section--paper simple" data-panel="elearning" id="elearning" hidden>
+  <div class="wrap">
+    <div class="panel simple__card">
+      <p class="term-hint"><span class="de-only">Dafür brauchen Sie keinen Termin. Schicken Sie mir einfach Kurs, Name und Matrikelnummer, ich schalte Sie frei.</span><span class="en-only">No appointment needed. Just send me course, name and student ID and I will give you access.</span></p>
+      <form class="access-form" novalidate>
           <label class="field"><span class="de-only">Kurs</span><span class="en-only">Course</span><select name="kurs" required><option value="">–</option><option value="Marketing (Grundstudium)">Marketing (Grundstudium) / Marketing (foundation)</option><option value="Schwerpunkt Marketing">Schwerpunkt Marketing / Marketing major</option><option value="Digitales Marketing">Digitales Marketing / Digital Marketing</option><option value="Marketingkommunikation">Marketingkommunikation / Marketing Communications</option><option value="Markt- und Konsumforschung">Markt- und Konsumforschung / Market and Consumer Research</option><option value="Principles of Marketing">Principles of Marketing</option><option value="Sales Management / CRM">Sales Management / CRM</option><option value="Anderer Kurs">Anderer Kurs / Other course</option></select></label>
           <div class="field-row"><label class="field field--row"><span class="de-only">Name</span><span class="en-only">Name</span><input name="name" required autocomplete="name"></label><label class="field field--row"><span class="de-only">Matrikelnummer</span><span class="en-only">Student ID</span><input name="matrikel" required inputmode="numeric"></label></div>
           <label class="field"><span class="de-only">THWS-E-Mail</span><span class="en-only">THWS email</span><input name="mail" type="email" autocomplete="email" placeholder="vorname.nachname@study.thws.de"></label>
@@ -74,7 +64,6 @@
           <p class="form-hint" hidden><span class="de-only">Bitte Kurs, Name und Matrikelnummer ausfüllen.</span><span class="en-only">Please fill in course, name and student ID.</span></p>
           <p class="note-small"><span class="de-only">Öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an andreas.fuchs@thws.de. Sie müssen nur noch auf Senden drücken.</span><span class="en-only">Opens your email app with a ready-made message to andreas.fuchs@thws.de. Just press send.</span></p>
         </form>
-      </article>
     </div>
   </div>
 </section>

@@ -92,6 +92,7 @@ document.addEventListener('submit', function (e) {
     if (!ok) return;
     tabs.forEach(function (t) { var on = t.getAttribute('data-tab') === name; t.classList.toggle('is-active', on); t.setAttribute('aria-selected', String(on)); });
     if (scroll) { var h = document.querySelector('.tabs'); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    loadCal();
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-tab], [data-tab-link]');
@@ -103,3 +104,16 @@ document.addEventListener('submit', function (e) {
   });
   show(location.hash.slice(1) || tabs[0].getAttribute('data-tab'), false);
 })();
+
+// Calendly direkt einbetten, sobald der jeweilige Tab sichtbar ist
+function loadCal() {
+  document.querySelectorAll('.cal-embed[data-cal]').forEach(function (box) {
+    if (box.dataset.loaded || box.closest('[hidden]')) return;
+    box.dataset.loaded = '1';
+    var f = document.createElement('iframe');
+    f.src = box.getAttribute('data-cal') + '?embed_type=Inline&hide_gdpr_banner=1&primary_color=1d4e9c&embed_domain=' + encodeURIComponent(location.hostname || 'professor.futureofmarketing.de');
+    f.title = 'Terminbuchung (Calendly)';
+    box.appendChild(f);
+  });
+}
+loadCal();
