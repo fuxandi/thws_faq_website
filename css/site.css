@@ -381,3 +381,13 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .wz-sep-row { margin: 10px 0 2px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); display: flex; align-items: center; gap: 10px; }
 .wz-sep-row::after { content: ""; flex: 1; height: 1px; background: var(--hairline); }
 #wizard .opt { padding: 13px 18px; }
+.access-form { margin: 4px 0 18px; }
+.field select { width: 100%; padding: 11px 13px; border: 1px solid var(--hairline-strong); border-radius: 10px; font-size: 16px; font-family: 'Roboto', sans-serif; color: var(--ink); background: #fff; }
+.field input { font-size: 16px; }
+.access-form .btn { margin-top: 4px; }
+.form-hint { color: #9B1C1C; font-size: 14px; margin: 10px 0 0; }
+.note-small { font-size: 13px; color: var(--muted); margin: 10px 0 0; line-height: 1.5; }
+.field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 12px; }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+.field--row { margin-bottom: 0; }
+.field input { width: 100%; padding: 11px 13px; border: 1px solid var(--hairline-strong); border-radius: 10px; font-family: 'Roboto', sans-serif; color: var(--ink); background: #fff; }

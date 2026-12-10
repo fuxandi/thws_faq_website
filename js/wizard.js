@@ -5,6 +5,7 @@
   const APPLY = 'https://app.notion.com/p/1471472810d48357a38381fd93acc443';
   const VP = 'https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html';
   const t = (de, en) => ({ de, en });
+  const ACCESS_FORM = "<form class=\"access-form\" novalidate>\n          <label class=\"field\"><span class=\"de-only\">Kurs</span><span class=\"en-only\">Course</span><select name=\"kurs\" required><option value=\"\">\u2013</option><option value=\"Marketing (Grundstudium)\">Marketing (Grundstudium) / Marketing (foundation)</option><option value=\"Schwerpunkt Marketing\">Schwerpunkt Marketing / Marketing major</option><option value=\"Digitales Marketing\">Digitales Marketing / Digital Marketing</option><option value=\"Marketingkommunikation\">Marketingkommunikation / Marketing Communications</option><option value=\"Markt- und Konsumforschung\">Markt- und Konsumforschung / Market and Consumer Research</option><option value=\"Principles of Marketing\">Principles of Marketing</option><option value=\"Sales Management / CRM\">Sales Management / CRM</option><option value=\"Anderer Kurs\">Anderer Kurs / Other course</option></select></label>\n          <div class=\"field-row\"><label class=\"field field--row\"><span class=\"de-only\">Name</span><span class=\"en-only\">Name</span><input name=\"name\" required autocomplete=\"name\"></label><label class=\"field field--row\"><span class=\"de-only\">Matrikelnummer</span><span class=\"en-only\">Student ID</span><input name=\"matrikel\" required inputmode=\"numeric\"></label></div>\n          <label class=\"field\"><span class=\"de-only\">THWS-E-Mail</span><span class=\"en-only\">THWS email</span><input name=\"mail\" type=\"email\" autocomplete=\"email\" placeholder=\"vorname.nachname@study.thws.de\"></label>\n          <button type=\"submit\" class=\"btn btn--blue btn--md\"><span class=\"de-only\">Anfrage senden</span><span class=\"en-only\">Send request</span> \u2192</button>\n          <p class=\"form-hint\" hidden><span class=\"de-only\">Bitte Kurs, Name und Matrikelnummer ausf\u00fcllen.</span><span class=\"en-only\">Please fill in course, name and student ID.</span></p>\n          <p class=\"note-small\"><span class=\"de-only\">\u00d6ffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an andreas.fuchs@thws.de. Sie m\u00fcssen nur noch auf Senden dr\u00fccken.</span><span class=\"en-only\">Opens your email app with a ready-made message to andreas.fuchs@thws.de. Just press send.</span></p>\n        </form>";
   const book = t('Sprechstunde buchen', 'Book office hours');
 
   // Knoten: q = Frage, opts = Auswahl; Endknoten: a = Antwort, acts = [label, href, extern?]
@@ -34,13 +35,9 @@
         ] },
       { l: t('Wer ich bin', 'Who I am'), s: t('Werdegang, Forschung, Bücher', 'Background, research, books'), go: 'ueber-mich/index.html' },
       { sep: t('Termin nötig?', 'Need an appointment?') },
-      { l: t('Zugang eLearning', 'Access to eLearning'), s: t('Moodle-Kurs fehlt', 'Missing Moodle course'), id: 'moodle',
-        q: t('Um welchen Kurs geht es?', 'Which course is it?'),
-        opts: [
-          { l: t('Marketing (Grundstudium)', 'Marketing (foundation)'), a: t('Der Kurs ist in den ersten drei Wochen des Semesters offen, Sie können sich selbst einschreiben. Danach ist er geschlossen. Nur wenn Sie die Frist verpasst haben, fragen Sie den Zugang an.', 'The course is open for self-enrolment in the first three weeks of the semester and closed afterwards. Only if you missed it, request access.'), acts: [[t('Zugang anfragen', 'Request access'), FORM, 1]] },
-          { l: t('Schwerpunkt Marketing', 'Marketing major'), a: t('Im Schwerpunkt trage ich alle Teilnehmenden zu Semesterbeginn selbst ein. Sie müssen nichts tun. Nur wenn Sie danach noch fehlen, melden Sie sich.', 'In the major I enrol all participants myself at the start of the semester. You do not need to do anything. Only if you are still missing afterwards, let me know.'), acts: [[t('Zugang anfragen', 'Request access'), FORM, 1]] },
-          { l: t('Anderer Kurs', 'Another course'), a: t('Fragen Sie den Zugang an und nennen Sie den Kurs.', 'Request access and name the course.'), acts: [[t('Zugang anfragen', 'Request access'), FORM, 1]] }
-        ] },
+      { l: t('Zugang eLearning', 'Access to eLearning'), s: t('Kurzes Formular, kein Termin', 'Short form, no appointment'), id: 'moodle',
+        a: t('Im Grundstudium können Sie sich in den ersten drei Wochen selbst einschreiben, im Schwerpunkt trage ich Sie zu Semesterbeginn ein. Fehlt Ihnen danach noch der Zugang, schicken Sie mir einfach diese Angaben.', 'In the foundation course you can self-enrol in the first three weeks; in the major I enrol you at the start of the semester. If you still lack access, just send me these details.'),
+        form: true, acts: [] },
       { l: t('Klausureinsicht', 'Post-exam review'), s: t('Ihre Klausur ansehen', 'Review your exam'),
         a: t('Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
@@ -63,7 +60,7 @@
       let html = `<div class="wz-top"><span class="form-card__kicker">${path.length ? crumbs : L(t('Was möchten Sie wissen?', 'What would you like to know?'))}</span>`
         + (path.length ? `<button type="button" class="link-change wz-back">← ${L(t('Zurück', 'Back'))}</button>` : '') + '</div>';
       if (node.a) {
-        html += `<p class="wz-answer">${L(node.a)}</p><div class="wz-acts">`
+        html += `<p class="wz-answer">${L(node.a)}</p>` + (node.form ? ACCESS_FORM : '') + `<div class="wz-acts">`
           + node.acts.map((a, i) => `<a class="btn ${i ? 'btn--line' : 'btn--blue'} btn--md" href="${esc(a[1])}"${a[2] ? ' target="_blank" rel="noopener"' : ''}>${L(a[0])} ${a[2] ? '↗' : '→'}</a>`).join('')
           + `</div><button type="button" class="link-change wz-restart">${L(t('Anderes Anliegen', 'Other request'))}</button>`;
       } else {

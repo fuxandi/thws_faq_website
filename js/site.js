@@ -68,3 +68,16 @@
   var h = location.hash.slice(1), c = h && document.getElementById(h);
   if (c && c.classList.contains('ccard')) open(c);
 })();
+
+// eLearning-Zugang: Formular öffnet fertige E-Mail
+document.addEventListener('submit', function (e) {
+  var f = e.target;
+  if (!f.classList || !f.classList.contains('access-form')) return;
+  e.preventDefault();
+  var v = function (n) { return (f.elements[n].value || '').trim(); };
+  var hint = f.querySelector('.form-hint');
+  if (!v('kurs') || !v('name') || !v('matrikel')) { if (hint) hint.hidden = false; return; }
+  if (hint) hint.hidden = true;
+  var body = 'Hallo Herr Fuchs,\n\nbitte schalten Sie mich für den eLearning-Kurs frei.\n\nKurs: ' + v('kurs') + '\nName: ' + v('name') + '\nMatrikelnummer: ' + v('matrikel') + (v('mail') ? '\nTHWS-E-Mail: ' + v('mail') : '') + '\n\nVielen Dank!';
+  location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent('Zugang eLearning: ' + v('kurs')) + '&body=' + encodeURIComponent(body);
+});
