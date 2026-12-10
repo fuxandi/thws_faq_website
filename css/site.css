@@ -455,3 +455,22 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .home__portrait figcaption span { color: var(--on-blue-2); }
 .home__portrait::before { inset: 14px -14px auto 14px; aspect-ratio: 1 / 1; height: auto; }
 @media (max-width: 900px) { .home__portrait figcaption { display: none; } }
+/* Porträt: Profilkopf über dem Text */
+.home__intro { grid-template-columns: 1fr; gap: 28px; }
+.home__portrait { display: flex; align-items: center; gap: 22px; width: auto; }
+.home__portrait img { width: 168px; height: auto; flex: none; aspect-ratio: 1 / 1; object-position: 50% 30%; border-radius: 50%; border: 5px solid rgba(255,255,255,.95); box-shadow: 0 24px 50px -24px rgba(0,0,0,.75); }
+.home__portrait::before { display: none; }
+.home__portrait figcaption { position: static; margin: 0; padding: 0; background: none; border: 0; box-shadow: none; gap: 4px; }
+.home__portrait figcaption strong { font-size: 20px; color: #fff; }
+.home__portrait figcaption span { font-size: 14.5px; color: var(--on-blue-2); }
+.home__text .home__title { margin-top: 14px; }
+@media (max-width: 1100px) { .home__intro { grid-template-columns: 1fr; } .home__portrait { width: auto; } }
+@media (max-width: 900px) { .home__intro { grid-template-columns: 1fr; } .home__portrait figcaption { display: flex; } }
+@media (max-width: 520px) { .home__portrait img { width: 112px; } .home__portrait figcaption strong { font-size: 17px; } }
+
+/* Startseite: linke Spalte oben bündig mit der Karte, etwas größeres Porträt */
+@media (min-width: 961px) {
+  .home__grid { align-items: start; }
+  .home__intro { padding-top: 8px; }
+  .home__portrait img { width: 190px; }
+}
