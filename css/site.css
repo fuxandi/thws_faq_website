@@ -827,3 +827,6 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .sems--en { grid-template-rows: auto auto repeat(4, 1fr); }
 .sems:not(.sems--en) { grid-template-rows: auto repeat(2, 1fr) auto; }
 @media (max-width: 520px) { .sems, .sems--en { grid-template-rows: none; } }
+.opt__body .opt__tag { align-self: flex-start; margin-top: 8px; padding: 5px 11px 5px 9px; }
+.opt__body .opt__tag b, .opt__body .opt__tag small { font-size: 11px; }
+@media (max-width: 420px) { .opt__body .opt__tag small { display: inline; } }

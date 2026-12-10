@@ -65,7 +65,7 @@
           + `</div><button type="button" class="link-change wz-restart">${L(t('Anderes Anliegen', 'Other request'))}</button>`;
       } else {
         html += `<div class="form-card__q">${L(node.q)}</div><div class="opt-list">`
-          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}</span>${o.b ? `<span class="opt__tag"><i></i><b>${L(o.b)}</b><small>${L(o.bs)}</small></span>` : ''}<span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
+          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}${o.b ? `<span class="opt__tag"><i></i><b>${L(o.b)}</b><small>${L(o.bs)}</small></span>` : ''}</span><span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
           + '</div>';
       }
       card.innerHTML = html;
