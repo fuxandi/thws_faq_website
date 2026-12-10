@@ -889,3 +889,6 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
   .agenda__bonus { margin: 8px 12px 16px; }
 }
 .agenda__note p { margin: 0; } .agenda__note { padding: 20px 24px; }
+/* Preis-Badges in Seitenfarben */
+.prize__badges .prize__badge { background: #EAF1FA; color: var(--blue); border: 0; font-size: 12.5px; letter-spacing: .03em; }
+.prize__badges .prize__badge--top { background: var(--blue); color: #fff; }
