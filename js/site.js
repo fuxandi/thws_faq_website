@@ -159,10 +159,10 @@ document.addEventListener('submit', function (e) {
   if (!f.classList || !f.classList.contains('thesis-form')) return;
   e.preventDefault();
   var hint = f.querySelector('.form-hint'), okMsg = f.querySelector('.form-ok'), btn = f.querySelector('button[type=submit]');
-  var bad = Array.prototype.filter.call(f.elements, function (el) { return el.required && (el.type === 'checkbox' ? !el.checked : !String(el.value).trim()); });
+  var seen = {}, bad = Array.prototype.filter.call(f.elements, function (el) { if (!el.required) return false; if (el.type === 'radio') { if (seen[el.name]) return false; seen[el.name] = 1; return !f.elements[el.name].value; } return el.type === 'checkbox' ? !el.checked : !String(el.value).trim(); });
   if (f.elements.email.value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.elements.email.value.trim())) bad.push(f.elements.email);
   f.querySelectorAll('.is-invalid').forEach(function (el) { el.classList.remove('is-invalid'); });
-  if (bad.length) { bad.forEach(function (el) { el.classList.add('is-invalid'); }); if (hint) hint.hidden = false; bad[0].focus(); return; }
+  if (bad.length) { bad.forEach(function (el) { (el.closest('.seg') || el).classList.add('is-invalid'); }); if (hint) hint.hidden = false; bad[0].focus(); return; }
   if (hint) hint.hidden = true;
   var v = function (n) { return (f.elements[n].value || '').trim(); };
   var name = v('vorname') + ' ' + v('nachname');
@@ -182,7 +182,7 @@ document.addEventListener('submit', function (e) {
   btn.disabled = true;
   fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
     .then(function (r) { return r.json(); })
-    .then(function (j) { if (!j.success) throw 0; f.querySelectorAll('.field, .field-row, .check, button').forEach(function (el) { el.hidden = true; el.style.display = 'none'; }); okMsg.hidden = false; })
+    .then(function (j) { if (!j.success) throw 0; f.querySelectorAll('.tf-step, .check, button').forEach(function (el) { el.style.display = 'none'; }); okMsg.hidden = false; okMsg.scrollIntoView({ behavior: 'smooth', block: 'center' }); })
     .catch(function () { btn.disabled = false; if (hint) { hint.hidden = false; hint.textContent = 'Senden hat nicht geklappt. Bitte schreiben Sie an andreas.fuchs@thws.de.'; } });
 });
 

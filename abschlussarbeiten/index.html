@@ -45,7 +45,7 @@
     <!-- STATUS: jedes Semester anpassen (Highlight-Box für offene Runde) -->
     <div class="hl-box" role="status">
       <div class="hl-box__main">
-        <span class="hl-box__badge"><i aria-hidden="true"></i><span class="de-only">Freie Plätze · Sommersemester 2027</span><span class="en-only">Places available · summer semester 2027</span></span>
+        <span class="hl-box__badge"><i aria-hidden="true"></i><span class="de-only">Noch freie Plätze · Sommersemester 2027</span><span class="en-only">Places still available · summer semester 2027</span></span>
         <h2 class="hl-box__title"><span class="de-only">Sie können noch einsteigen.</span><span class="en-only">You can still join.</span></h2>
         <p class="hl-box__text"><span class="de-only">Die reguläre Anmeldefrist (30. November 2026) ist vorbei, es gibt aber noch freie Plätze. Füllen Sie einfach das Formular aus, ich melde mich zeitnah bei Ihnen.</span><span class="en-only">The regular registration period (30 November 2026) is over, but places are still available. Just fill in the form and I will get back to you shortly.</span></p>
       </div>
@@ -59,32 +59,52 @@
       <li><strong><span class="de-only">Gute Vorbereitung:</span><span class="en-only">Solid preparation:</span></strong> <span class="de-only">Im Bachelor-Seminar werden Sie im Crashkurs fit für das wissenschaftliche Arbeiten gemacht.</span><span class="en-only">the bachelor seminar gets you ready for academic writing in a crash course.</span></li>
     </ul>
     <p class="simple__note simple__note--lead"><span class="de-only">Eine formelle Bewerbung ist nicht nötig. Füllen Sie einfach das Formular aus, eine erste Themenidee genügt. Vollständige Angaben helfen mir bei der Planung.</span><span class="en-only">No formal application is required. Just fill out the form; a first topic idea is enough. Complete information helps me plan.</span></p>
-    <form class="thesis-form panel" id="formular" data-key="d715ca7f-8a10-4c17-9da2-1c6feb34a783" novalidate>
-      <h2 class="simple__h"><span class="de-only">Anmeldeformular</span><span class="en-only">Registration form</span></h2>
-      <div class="field-row">
-        <label class="field field--row"><span class="de-only">Nachname *</span><span class="en-only">Surname *</span><input name="nachname" required autocomplete="family-name"></label>
-        <label class="field field--row"><span class="de-only">Vorname *</span><span class="en-only">First name *</span><input name="vorname" required autocomplete="given-name"></label>
+    <form class="thesis-form" id="formular" data-key="d715ca7f-8a10-4c17-9da2-1c6feb34a783" novalidate>
+      <div class="tf-head">
+        <span class="tf-head__kicker"><span class="de-only">Sommersemester 2027</span><span class="en-only">Summer semester 2027</span></span>
+        <h2 class="tf-head__title"><span class="de-only">Anmeldung zur Abschlussarbeit</span><span class="en-only">Thesis registration</span></h2>
+        <p class="tf-head__sub"><span class="de-only">Dauert etwa zwei Minuten. Eine erste Themenidee genügt.</span><span class="en-only">Takes about two minutes. A first topic idea is enough.</span></p>
       </div>
-      <div class="field-row">
-        <label class="field field--row"><span class="de-only">Matrikelnummer *</span><span class="en-only">Student number *</span><input name="matrikel" required inputmode="numeric"></label>
-        <label class="field field--row"><span class="de-only">E-Mail *</span><span class="en-only">Email *</span><input name="email" type="email" required autocomplete="email"></label>
+      <div class="tf-body">
+        <fieldset class="tf-step">
+          <legend><span class="tf-step__n">1</span><span class="de-only">Über Sie</span><span class="en-only">About you</span></legend>
+          <div class="field-row">
+            <label class="field field--row"><span class="de-only">Vorname *</span><span class="en-only">First name *</span><input name="vorname" required autocomplete="given-name" placeholder="Max"></label>
+            <label class="field field--row"><span class="de-only">Nachname *</span><span class="en-only">Surname *</span><input name="nachname" required autocomplete="family-name" placeholder="Mustermann"></label>
+          </div>
+          <div class="field-row">
+            <label class="field field--row"><span class="de-only">Matrikelnummer *</span><span class="en-only">Student number *</span><input name="matrikel" required inputmode="numeric" placeholder="5123456"></label>
+            <label class="field field--row"><span class="de-only">E-Mail *</span><span class="en-only">Email *</span><input name="email" type="email" required autocomplete="email" placeholder="vorname.nachname@study.thws.de"></label>
+          </div>
+        </fieldset>
+        <fieldset class="tf-step">
+          <legend><span class="tf-step__n">2</span><span class="de-only">Ihr Studium</span><span class="en-only">Your studies</span></legend>
+          <div class="field"><span><span class="de-only">Art der Arbeit *</span><span class="en-only">Type of thesis *</span></span>
+            <div class="seg" role="radiogroup">
+              <label class="seg__opt"><input type="radio" name="art" value="Bachelor" required><span>🎓 Bachelor</span></label>
+              <label class="seg__opt"><input type="radio" name="art" value="Master" required><span>🎓 Master</span></label>
+            </div>
+          </div>
+          <div class="field-row">
+            <label class="field field--row"><span class="de-only">Studiengang *</span><span class="en-only">Study programme *</span><select name="studiengang" required><option value="">–</option><option>BA Betriebswirtschaft</option><option>BA International Management</option><option>BA Medienmanagement</option><option>BA Business Analytics</option><option>BA Rettungsmanagement</option><option>BA Weintourismus</option><option>MA Marken- und Medienmanagement</option><option>MA Integriertes Innovationsmanagement</option><option>MA Global Dynamics</option></select></label>
+            <label class="field field--row"><span class="de-only">Aktuelles Fachsemester *</span><span class="en-only">Current semester *</span><select name="fachsemester" required><option value="">–</option><option>Semester 1</option><option>Semester 2</option><option>Semester 3</option><option>Semester 4</option><option>Semester 5</option><option>Semester 6</option><option>Semester 7</option><option>Semester 8</option><option>Semester 9</option><option>Semester 10+</option></select></label>
+          </div>
+          <div class="field-row">
+            <label class="field field--row"><span class="de-only">Erster Schwerpunkt (nur Bachelor)</span><span class="en-only">First focus (Bachelor only)</span><select name="schwerpunkt1"><option value="">–</option><option>Bank- Finanz- und Investitionswirtschaft</option><option>Cross Media Redaktion</option><option>Finance &amp; Accounting</option><option>Logistics</option><option>Ökonomik strategischen Verhaltens</option><option>Personalmanagement</option><option>Human Resource Management</option><option>Logistik</option><option>Management von Medienunternehmen</option><option>Marketing</option><option>PR/Unternehmenskommunikation</option><option>Rechnungswesen</option><option>Wirtschaftsinformatik und Digital Business</option><option>Change Management &amp; Business Transformation</option><option>Controlling als Führungsunterstützung</option><option>Financial Services</option><option>Managementorientiertes Controlling</option><option>Marketing &amp; Sales Management</option><option>Entrepreneurship &amp; SME</option><option>Unternehmensbesteuerung</option></select></label>
+            <label class="field field--row"><span class="de-only">Zweiter Schwerpunkt (nur Bachelor)</span><span class="en-only">Second focus (Bachelor only)</span><select name="schwerpunkt2"><option value="">–</option><option>Bank- Finanz- und Investitionswirtschaft</option><option>Cross Media Redaktion</option><option>Finance &amp; Accounting</option><option>Logistics</option><option>Ökonomik strategischen Verhaltens</option><option>Personalmanagement</option><option>Human Resource Management</option><option>Logistik</option><option>Management von Medienunternehmen</option><option>Marketing</option><option>PR/Unternehmenskommunikation</option><option>Rechnungswesen</option><option>Wirtschaftsinformatik und Digital Business</option><option>Change Management &amp; Business Transformation</option><option>Controlling als Führungsunterstützung</option><option>Financial Services</option><option>Managementorientiertes Controlling</option><option>Marketing &amp; Sales Management</option><option>Entrepreneurship &amp; SME</option><option>Unternehmensbesteuerung</option></select></label>
+          </div>
+        </fieldset>
+        <fieldset class="tf-step">
+          <legend><span class="tf-step__n">3</span><span class="de-only">Ihre Arbeit</span><span class="en-only">Your thesis</span></legend>
+          <label class="field"><span class="de-only">Voraussichtlicher Starttermin *</span><span class="en-only">Expected start date *</span><input name="start" type="month" required></label>
+          <label class="field"><span class="de-only">Themenidee (eine grobe Richtung reicht)</span><span class="en-only">Topic idea (a rough direction is enough)</span><textarea name="thema" rows="3" placeholder="z. B. KI-Agenten im B2B-Vertrieb"></textarea></label>
+          <label class="field"><span class="de-only">Weitere Anmerkungen</span><span class="en-only">Further comments</span><textarea name="anmerkungen" rows="2" placeholder="z. B. Kooperation mit einem Unternehmen"></textarea></label>
+        </fieldset>
+        <label class="check"><input type="checkbox" name="dsgvo" required> <span><span class="de-only">Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anmeldung per E-Mail an Prof. Fuchs übermittelt werden. *</span><span class="en-only">I agree that my details are sent to Prof. Fuchs by email to process my registration. *</span></span></label>
+        <button type="submit" class="btn btn--blue btn--lg tf-submit"><span class="de-only">Anmeldung absenden</span><span class="en-only">Send registration</span> →</button>
+        <p class="form-hint" hidden><span class="de-only">Bitte alle Pflichtfelder (*) ausfüllen.</span><span class="en-only">Please fill in all required fields (*).</span></p>
+        <div class="form-ok tf-ok" hidden><span class="tf-ok__icon">✓</span><div><strong><span class="de-only">Vielen Dank, Ihre Anmeldung ist angekommen!</span><span class="en-only">Thank you, your registration has arrived!</span></strong><br><span class="de-only">Ich melde mich zeitnah per E-Mail bei Ihnen.</span><span class="en-only">I will get back to you by email shortly.</span></div></div>
       </div>
-      <div class="field-row">
-        <label class="field field--row"><span class="de-only">Art der Arbeit *</span><span class="en-only">Type of thesis *</span><select name="art" required><option value="">–</option><option>Bachelor</option><option>Master</option></select></label>
-        <label class="field field--row"><span class="de-only">Aktuelles Fachsemester *</span><span class="en-only">Current semester *</span><select name="fachsemester" required><option value="">–</option><option>Semester 1</option><option>Semester 2</option><option>Semester 3</option><option>Semester 4</option><option>Semester 5</option><option>Semester 6</option><option>Semester 7</option><option>Semester 8</option><option>Semester 9</option><option>Semester 10+</option></select></label>
-      </div>
-      <label class="field"><span class="de-only">Studiengang *</span><span class="en-only">Study programme *</span><select name="studiengang" required><option value="">–</option><option>BA Betriebswirtschaft</option><option>BA International Management</option><option>BA Medienmanagement</option><option>BA Business Analytics</option><option>BA Rettungsmanagement</option><option>BA Weintourismus</option><option>MA Marken- und Medienmanagement</option><option>MA Integriertes Innovationsmanagement</option><option>MA Global Dynamics</option></select></label>
-      <div class="field-row">
-        <label class="field field--row"><span class="de-only">Erster Schwerpunkt (nur Bachelor)</span><span class="en-only">First focus (Bachelor only)</span><select name="schwerpunkt1"><option value="">–</option><option>Bank- Finanz- und Investitionswirtschaft</option><option>Cross Media Redaktion</option><option>Finance &amp; Accounting</option><option>Logistics</option><option>Ökonomik strategischen Verhaltens</option><option>Personalmanagement</option><option>Human Resource Management</option><option>Logistik</option><option>Management von Medienunternehmen</option><option>Marketing</option><option>PR/Unternehmenskommunikation</option><option>Rechnungswesen</option><option>Wirtschaftsinformatik und Digital Business</option><option>Change Management &amp; Business Transformation</option><option>Controlling als Führungsunterstützung</option><option>Financial Services</option><option>Managementorientiertes Controlling</option><option>Marketing &amp; Sales Management</option><option>Entrepreneurship &amp; SME</option><option>Unternehmensbesteuerung</option></select></label>
-        <label class="field field--row"><span class="de-only">Zweiter Schwerpunkt (nur Bachelor)</span><span class="en-only">Second focus (Bachelor only)</span><select name="schwerpunkt2"><option value="">–</option><option>Bank- Finanz- und Investitionswirtschaft</option><option>Cross Media Redaktion</option><option>Finance &amp; Accounting</option><option>Logistics</option><option>Ökonomik strategischen Verhaltens</option><option>Personalmanagement</option><option>Human Resource Management</option><option>Logistik</option><option>Management von Medienunternehmen</option><option>Marketing</option><option>PR/Unternehmenskommunikation</option><option>Rechnungswesen</option><option>Wirtschaftsinformatik und Digital Business</option><option>Change Management &amp; Business Transformation</option><option>Controlling als Führungsunterstützung</option><option>Financial Services</option><option>Managementorientiertes Controlling</option><option>Marketing &amp; Sales Management</option><option>Entrepreneurship &amp; SME</option><option>Unternehmensbesteuerung</option></select></label>
-      </div>
-      <label class="field"><span class="de-only">Voraussichtlicher Starttermin *</span><span class="en-only">Expected start date *</span><input name="start" type="month" required></label>
-      <label class="field"><span class="de-only">Themenvorschlag (eine grobe Richtung reicht)</span><span class="en-only">Suggested topic (a rough direction is enough)</span><textarea name="thema" rows="3"></textarea></label>
-      <label class="field"><span class="de-only">Weitere Anmerkungen (z. B. Kooperation mit einem Unternehmen)</span><span class="en-only">Further comments (e.g. cooperation with a company)</span><textarea name="anmerkungen" rows="3"></textarea></label>
-      <label class="check"><input type="checkbox" name="dsgvo" required> <span><span class="de-only">Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anmeldung per E-Mail an Prof. Fuchs übermittelt werden. *</span><span class="en-only">I agree that my details are sent to Prof. Fuchs by email to process my registration. *</span></span></label>
-      <button type="submit" class="btn btn--blue btn--lg"><span class="de-only">Anmeldung absenden</span><span class="en-only">Send registration</span> →</button>
-      <p class="form-hint" hidden><span class="de-only">Bitte alle Pflichtfelder (*) ausfüllen.</span><span class="en-only">Please fill in all required fields (*).</span></p>
-      <p class="form-ok" hidden><span class="de-only">Vielen Dank! Ihre Anmeldung ist angekommen. Ich melde mich zeitnah bei Ihnen.</span><span class="en-only">Thank you! Your registration has arrived. I will get back to you shortly.</span></p>
     </form>
 
   </div>
