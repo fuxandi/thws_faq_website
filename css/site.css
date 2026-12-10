@@ -378,3 +378,6 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .link-change:hover { color: var(--blue); }
 @keyframes fomFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .wz-answer, .opt-list { animation: none; } }
+.wz-sep-row { margin: 10px 0 2px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--subtle); display: flex; align-items: center; gap: 10px; }
+.wz-sep-row::after { content: ""; flex: 1; height: 1px; background: var(--hairline); }
+#wizard .opt { padding: 13px 18px; }
