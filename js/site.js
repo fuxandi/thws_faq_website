@@ -87,9 +87,12 @@ document.addEventListener('submit', function (e) {
   var tabs = document.querySelectorAll('[data-tab]');
   if (!tabs.length) return;
   function show(name, scroll) {
-    var ok = false;
-    document.querySelectorAll('[data-panel]').forEach(function (p) { var on = p.getAttribute('data-panel') === name; p.hidden = !on; ok = ok || on; });
-    if (!ok) return;
+    if (!document.querySelector('[data-panel="' + name + '"]')) {
+      var el = name && document.getElementById(name), host = el && el.closest('[data-panel]');
+      if (!host) return;
+      name = host.getAttribute('data-panel');
+    }
+    document.querySelectorAll('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== name; });
     tabs.forEach(function (t) { var on = t.getAttribute('data-tab') === name; t.classList.toggle('is-active', on); t.setAttribute('aria-selected', String(on)); });
     if (scroll) { var h = document.querySelector('.tabs'); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     loadCal();
@@ -131,4 +134,37 @@ document.addEventListener('submit', function (e) {
   if (hint) hint.hidden = true;
   var body = 'Hallo Herr Fuchs,\n\nich studiere bei Ihnen und möchte gern die Premium-Inhalte von Future of Marketing lesen.\n\nName: ' + name + '\nE-Mail für den Newsletter: ' + mail + '\n\nVielen Dank!';
   location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent('Premium-Zugang Newsletter: ' + name) + '&body=' + encodeURIComponent(body);
+});
+
+// Anmeldeformular Abschlussarbeit: per Web3Forms an andreas.fuchs@thws.de (Schlüssel in data-key), sonst mailto
+document.addEventListener('submit', function (e) {
+  var f = e.target;
+  if (!f.classList || !f.classList.contains('thesis-form')) return;
+  e.preventDefault();
+  var hint = f.querySelector('.form-hint'), okMsg = f.querySelector('.form-ok'), btn = f.querySelector('button[type=submit]');
+  var bad = Array.prototype.filter.call(f.elements, function (el) { return el.required && (el.type === 'checkbox' ? !el.checked : !String(el.value).trim()); });
+  if (f.elements.email.value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.elements.email.value.trim())) bad.push(f.elements.email);
+  f.querySelectorAll('.is-invalid').forEach(function (el) { el.classList.remove('is-invalid'); });
+  if (bad.length) { bad.forEach(function (el) { el.classList.add('is-invalid'); }); if (hint) hint.hidden = false; bad[0].focus(); return; }
+  if (hint) hint.hidden = true;
+  var v = function (n) { return (f.elements[n].value || '').trim(); };
+  var name = v('vorname') + ' ' + v('nachname');
+  var rows = [['Nachname', v('nachname')], ['Vorname', v('vorname')], ['Matrikelnummer', v('matrikel')], ['E-Mail', v('email')],
+    ['Art der Arbeit', v('art')], ['Fachsemester', v('fachsemester')], ['Studiengang', v('studiengang')],
+    ['Erster Schwerpunkt', v('schwerpunkt1') || '–'], ['Zweiter Schwerpunkt', v('schwerpunkt2') || '–'],
+    ['Voraussichtliche Abgabe', v('abgabe')], ['Themenvorschlag', v('thema') || '–'], ['Anmerkungen', v('anmerkungen') || '–']];
+  var subject = 'Anmeldung Abschlussarbeit: ' + name;
+  var key = f.getAttribute('data-key');
+  if (!key) {
+    var body = 'Hallo Herr Fuchs,\n\nhiermit melde ich mich für eine Abschlussarbeit bei Ihnen an.\n\n' + rows.map(function (r) { return r[0] + ': ' + r[1]; }).join('\n') + '\n\nViele Grüße\n' + name;
+    location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    return;
+  }
+  var data = { access_key: key, subject: subject, from_name: 'Website Abschlussarbeiten', replyto: v('email') };
+  rows.forEach(function (r) { data[r[0]] = r[1]; });
+  btn.disabled = true;
+  fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+    .then(function (r) { return r.json(); })
+    .then(function (j) { if (!j.success) throw 0; f.querySelectorAll('.field, .field-row, .check, button').forEach(function (el) { el.hidden = true; el.style.display = 'none'; }); okMsg.hidden = false; })
+    .catch(function () { btn.disabled = false; if (hint) { hint.hidden = false; hint.textContent = 'Senden hat nicht geklappt. Bitte schreiben Sie an andreas.fuchs@thws.de.'; } });
 });

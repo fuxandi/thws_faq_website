@@ -49,7 +49,7 @@
         <h2 class="hl-box__title"><span class="de-only">Sie können noch einsteigen.</span><span class="en-only">You can still join.</span></h2>
         <p class="hl-box__text"><span class="de-only">Die reguläre Anmeldefrist (30. November 2026) ist vorbei, es gibt aber noch freie Plätze. Füllen Sie einfach das Formular aus, ich melde mich zeitnah bei Ihnen.</span><span class="en-only">The regular registration period (30 November 2026) is over, but places are still available. Just fill in the form and I will get back to you shortly.</span></p>
       </div>
-      <a class="btn btn--white btn--lg hl-box__btn" href="https://app.notion.com/p/1471472810d48357a38381fd93acc443" target="_blank" rel="noopener"><span class="de-only">Zum Anmeldeformular</span><span class="en-only">Registration form</span> ↗</a>
+      <a class="btn btn--white btn--lg hl-box__btn" href="#formular" data-scroll><span class="de-only">Zum Anmeldeformular</span><span class="en-only">Registration form</span> ↓</a>
     </div>
     <h2 class="simple__h"><span class="de-only">So läuft es</span><span class="en-only">How it works</span></h2>
     <ul class="expect">
@@ -59,10 +59,34 @@
       <li><strong><span class="de-only">Gute Vorbereitung:</span><span class="en-only">Solid preparation:</span></strong> <span class="de-only">Im Bachelor-Seminar werden Sie im Crashkurs fit für das wissenschaftliche Arbeiten gemacht.</span><span class="en-only">the bachelor seminar gets you ready for academic writing in a crash course.</span></li>
     </ul>
     <p class="simple__note simple__note--lead"><span class="de-only">Eine formelle Bewerbung ist nicht nötig. Füllen Sie einfach das Formular aus, eine erste Themenidee genügt. Vollständige Angaben helfen mir bei der Planung.</span><span class="en-only">No formal application is required. Just fill out the form; a first topic idea is enough. Complete information helps me plan.</span></p>
-    <div class="cta-row">
-      <!-- BEWERBUNGSLINK: Notion-Formular der aktuellen Runde -->
-      <a class="btn btn--blue btn--lg" href="https://app.notion.com/p/1471472810d48357a38381fd93acc443" target="_blank" rel="noopener"><span class="de-only">Zum Anmeldeformular</span><span class="en-only">Registration form</span> ↗</a>
-    </div>
+    <form class="thesis-form panel" id="formular" data-key="" novalidate>
+      <h2 class="simple__h"><span class="de-only">Anmeldeformular</span><span class="en-only">Registration form</span></h2>
+      <div class="field-row">
+        <label class="field field--row"><span class="de-only">Nachname *</span><span class="en-only">Surname *</span><input name="nachname" required autocomplete="family-name"></label>
+        <label class="field field--row"><span class="de-only">Vorname *</span><span class="en-only">First name *</span><input name="vorname" required autocomplete="given-name"></label>
+      </div>
+      <div class="field-row">
+        <label class="field field--row"><span class="de-only">Matrikelnummer *</span><span class="en-only">Student number *</span><input name="matrikel" required inputmode="numeric"></label>
+        <label class="field field--row"><span class="de-only">E-Mail *</span><span class="en-only">Email *</span><input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <div class="field-row">
+        <label class="field field--row"><span class="de-only">Art der Arbeit *</span><span class="en-only">Type of thesis *</span><select name="art" required><option value="">–</option><option>Bachelor</option><option>Master</option></select></label>
+        <label class="field field--row"><span class="de-only">Aktuelles Fachsemester *</span><span class="en-only">Current semester *</span><select name="fachsemester" required><option value="">–</option><option>Semester 1</option><option>Semester 2</option><option>Semester 3</option><option>Semester 4</option><option>Semester 5</option><option>Semester 6</option><option>Semester 7</option><option>Semester 8</option><option>Semester 9</option><option>Semester 10+</option></select></label>
+      </div>
+      <label class="field"><span class="de-only">Studiengang *</span><span class="en-only">Study programme *</span><select name="studiengang" required><option value="">–</option><option>BA Betriebswirtschaft</option><option>BA International Management</option><option>BA Medienmanagement</option><option>BA Business Analytics</option><option>MA Marken- und Medienmanagement</option><option>MA Integriertes Innovationsmanagement</option><option>MA Global Dynamics</option></select></label>
+      <div class="field-row">
+        <label class="field field--row"><span class="de-only">Erster Schwerpunkt (nur Bachelor)</span><span class="en-only">First focus (Bachelor only)</span><select name="schwerpunkt1"><option value="">–</option><option>Bank- Finanz- und Investitionswirtschaft</option><option>Cross Media Redaktion</option><option>Finance &amp; Accounting</option><option>Logistics</option><option>Ökonomik strategischen Verhaltens</option><option>Personalmanagement</option><option>Human Resource Management</option><option>Logistik</option><option>Management von Medienunternehmen</option><option>Marketing</option><option>PR/Unternehmenskommunikation</option><option>Rechnungswesen</option><option>Wirtschaftsinformatik und Digital Business</option><option>Change Management &amp; Business Transformation</option><option>Controlling als Führungsunterstützung</option><option>Financial Services</option><option>Managementorientiertes Controlling</option><option>Marketing &amp; Sales Management</option><option>Entrepreneurship &amp; SME</option><option>Unternehmensbesteuerung</option></select></label>
+        <label class="field field--row"><span class="de-only">Zweiter Schwerpunkt (nur Bachelor)</span><span class="en-only">Second focus (Bachelor only)</span><select name="schwerpunkt2"><option value="">–</option><option>Bank- Finanz- und Investitionswirtschaft</option><option>Cross Media Redaktion</option><option>Finance &amp; Accounting</option><option>Logistics</option><option>Ökonomik strategischen Verhaltens</option><option>Personalmanagement</option><option>Human Resource Management</option><option>Logistik</option><option>Management von Medienunternehmen</option><option>Marketing</option><option>PR/Unternehmenskommunikation</option><option>Rechnungswesen</option><option>Wirtschaftsinformatik und Digital Business</option><option>Change Management &amp; Business Transformation</option><option>Controlling als Führungsunterstützung</option><option>Financial Services</option><option>Managementorientiertes Controlling</option><option>Marketing &amp; Sales Management</option><option>Entrepreneurship &amp; SME</option><option>Unternehmensbesteuerung</option></select></label>
+      </div>
+      <label class="field"><span class="de-only">Voraussichtlicher Abgabetermin *</span><span class="en-only">Expected submission date *</span><input name="abgabe" type="month" required></label>
+      <label class="field"><span class="de-only">Themenvorschlag (eine grobe Richtung reicht)</span><span class="en-only">Suggested topic (a rough direction is enough)</span><textarea name="thema" rows="3"></textarea></label>
+      <label class="field"><span class="de-only">Weitere Anmerkungen (z. B. Kooperation mit einem Unternehmen)</span><span class="en-only">Further comments (e.g. cooperation with a company)</span><textarea name="anmerkungen" rows="3"></textarea></label>
+      <label class="check"><input type="checkbox" name="dsgvo" required> <span><span class="de-only">Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anmeldung per E-Mail an Prof. Fuchs übermittelt werden. *</span><span class="en-only">I agree that my details are sent to Prof. Fuchs by email to process my registration. *</span></span></label>
+      <button type="submit" class="btn btn--blue btn--lg"><span class="de-only">Anmeldung absenden</span><span class="en-only">Send registration</span> →</button>
+      <p class="form-hint" hidden><span class="de-only">Bitte alle Pflichtfelder (*) ausfüllen.</span><span class="en-only">Please fill in all required fields (*).</span></p>
+      <p class="form-ok" hidden><span class="de-only">Vielen Dank! Ihre Anmeldung ist angekommen. Ich melde mich zeitnah bei Ihnen.</span><span class="en-only">Thank you! Your registration has arrived. I will get back to you shortly.</span></p>
+    </form>
+
   </div>
 </section>
 
