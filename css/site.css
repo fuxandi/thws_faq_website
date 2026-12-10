@@ -814,3 +814,16 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .pick__opt--deep p { color: var(--muted); }
 .pick__or { align-self: center; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.6); }
 @media (max-width: 760px) { .pick__opts { grid-template-columns: 1fr; } .pick__or { justify-self: center; } }
+/* einheitliche Höhen: Zeilen beider Semester-Spalten über Subgrid ausrichten */
+.sems { align-items: stretch; }
+.sems .sem { display: grid; grid-template-rows: subgrid; row-gap: 8px; }
+.sems:not(.sems--en) .sem { grid-row: span 4; }
+.sems--en .sem { grid-row: span 6; }
+.sem__box { height: 100%; box-sizing: border-box; justify-content: flex-start; }
+.sem__box .sem__people { margin-top: auto; padding-top: 8px; }
+.sem__score { margin-top: 0; justify-content: flex-end; }
+.tracks { align-items: stretch; }
+@media (max-width: 520px) { .sems .sem { grid-row: auto; grid-template-rows: none; display: flex; } }
+.sems--en { grid-template-rows: auto auto repeat(4, 1fr); }
+.sems:not(.sems--en) { grid-template-rows: auto repeat(2, 1fr) auto; }
+@media (max-width: 520px) { .sems, .sems--en { grid-template-rows: none; } }
