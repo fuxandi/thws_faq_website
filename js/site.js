@@ -79,7 +79,15 @@ document.addEventListener('submit', function (e) {
   if (!v('kurs') || !v('name') || !v('matrikel')) { if (hint) hint.hidden = false; return; }
   if (hint) hint.hidden = true;
   var body = 'Hallo Herr Fuchs,\n\nbitte schalten Sie mich für den eLearning-Kurs frei.\n\nKurs: ' + v('kurs') + '\nName: ' + v('name') + '\nMatrikelnummer: ' + v('matrikel') + (v('mail') ? '\nTHWS-E-Mail: ' + v('mail') : '') + '\n\nVielen Dank!';
-  location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent('Zugang eLearning: ' + v('kurs')) + '&body=' + encodeURIComponent(body);
+  var key = f.getAttribute('data-key'), subject = 'Zugang eLearning: ' + v('kurs') + ' (' + v('name') + ')';
+  if (!key) { location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body); return; }
+  var btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+  var data = { access_key: key, subject: subject, from_name: 'Website eLearning-Zugang', Kurs: v('kurs'), Name: v('name'), Matrikelnummer: v('matrikel'), 'THWS-E-Mail': v('mail') || '–' };
+  if (v('mail')) data.replyto = v('mail');
+  fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+    .then(function (r) { return r.json(); })
+    .then(function (j) { if (!j.success) throw 0; f.querySelectorAll('.field, .field-row, button').forEach(function (el) { el.style.display = 'none'; }); var ok = f.querySelector('.form-ok'); if (ok) ok.hidden = false; })
+    .catch(function () { btn.disabled = false; location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body); });
 });
 
 // Tabs (z. B. Abschlussarbeiten: Anmeldung / Betreuung), per #hash ansteuerbar
