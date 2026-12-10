@@ -28,7 +28,7 @@
           { l: t('Welche Themen gehen?', 'Which topics work?'), a: t('Marketing, Vertrieb und Strategie, z. B. KI im Marketing, MarTech, Kundenverhalten oder Social Media. Gern mit einem Unternehmen als Praxispartner.', 'Marketing, sales and strategy, e.g. AI in marketing, MarTech, customer behavior or social media. A company partner is welcome.'), acts: [[t('Themenfelder ansehen', 'See topic areas'), 'abschlussarbeiten/index.html#anmeldung']] }
         ] },
       { l: t('Vorlesungen & Moodle-Kurse', 'Courses & Moodle'), go: 'lehre/index.html' },
-      { l: t('Schwerpunkt Marketing wählen', 'Choose the marketing major'), 
+      { l: t('Infos zu den Schwerpunkten Marketing', 'About the marketing majors'), 
         q: t('Welcher Schwerpunkt interessiert Sie?', 'Which major interests you?'),
         opts: [
           { l: t('Marketing (deutscher Schwerpunkt)', 'Marketing (German-taught major)'), a: t('Der deutsche Schwerpunkt Marketing: modernes Marketing mit KI, MarTech und Agentic Marketing, dazu Praxisprojekte mit Unternehmen aus der Region.', 'The German marketing major: modern marketing with AI, MarTech and agentic marketing, plus hands-on projects with regional companies.'), acts: [[t('Mehr zum Schwerpunkt', 'More on the major'), 'schwerpunkt/index.html']] },
