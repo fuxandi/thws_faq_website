@@ -758,3 +758,6 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .legal p { font-size: 16px; line-height: 1.65; color: var(--ink); margin: 0 0 12px; }
 .legal a { color: var(--blue); font-weight: 600; }
 .legal__date { color: var(--muted) !important; font-size: 14px !important; margin-top: 24px !important; }
+.track__course { font-weight: 700; color: var(--blue); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.track__course:hover { text-decoration-color: transparent; }
+.track--en .track__course { color: var(--cyan); }
