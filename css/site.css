@@ -622,3 +622,12 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .check.is-invalid, .check input.is-invalid { outline: 2px solid rgba(192,57,43,.4); outline-offset: 2px; border-radius: 4px; }
 .form-ok { background: #E6F4EC; border: 1px solid #A9D8BC; color: #1E6B3D; border-radius: 12px; padding: 16px 18px; font-weight: 600; margin: 0; }
 @media (max-width: 560px) { .thesis-form { padding: 22px 18px; } .thesis-form .btn { width: 100%; justify-content: center; } }
+/* Betreuung: Wie sieht die Betreuung aus? */
+.care-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin-bottom: 18px; }
+.care { background: #fff; border: 1px solid var(--hairline, #e6ebf2); border-radius: 16px; padding: 22px 22px 20px; }
+.care__icon { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: #E7EEF8; font-size: 21px; margin-bottom: 12px; }
+.care__title { font-size: 18px; font-weight: 700; color: var(--ink); margin: 0 0 6px; }
+.care__text { font-size: 15.5px; line-height: 1.55; color: var(--muted); margin: 0; }
+.care-wish { background: #E7EEF8; border-radius: 14px; padding: 16px 20px; font-size: 16px; line-height: 1.55; color: var(--ink); margin: 0 0 8px; }
+.simple__h--gap { margin-top: 44px; }
+@media (max-width: 700px) { .care-grid { grid-template-columns: 1fr; } }
