@@ -632,3 +632,4 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .simple__h--gap { margin-top: 44px; }
 @media (max-width: 700px) { .care-grid { grid-template-columns: 1fr; } }
 .care__link { display: inline-block; margin-top: 12px; font-weight: 700; font-size: 15px; color: var(--blue); text-decoration: none; } .care__link:hover { text-decoration: underline; }
+.footer-li svg { background: none; padding: 0; width: 22px; height: 22px; color: #fff; fill: #fff; border-radius: 0; }
