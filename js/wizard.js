@@ -43,8 +43,7 @@
           { l: t('Wie melde ich mich an?', 'How do I sign up?'), a: t('Spätestens im fünften Semester wählen Sie zwei von 19 Schwerpunkten, über die offizielle Schwerpunktwahl der Fakultät. Eine Bewerbung bei mir ist nicht nötig; Termine und Fristen kündigt der Fakultätsservice an.', 'By your fifth semester you choose two of 19 majors via the faculty\'s official major selection. No need to apply to me; the faculty office announces dates and deadlines.'), acts: [[t('Mehr zu den Schwerpunkten', 'More on the majors'), 'schwerpunkt/index.html']] },
           { l: t('Ich bin unsicher', 'I am not sure'), a: t('Beide führen ins moderne Marketing; der englische Major bringt zusätzlich Vertrieb und internationale Kommilitonen. Der Vergleich auf der Seite hilft bei der Entscheidung.', 'Both lead into modern marketing; the English major adds sales and international classmates. The comparison on the page helps you decide.'), acts: [[t('Zum Vergleich', 'Comparison'), 'schwerpunkt/index.html']] }
         ] },
-      { l: t('Newsletter gratis lesen', 'Read the newsletter for free'), go: 'newsletter/index.html' },
-      { l: t('Über Prof. Dr. Andreas Fuchs', 'About Prof. Dr. Andreas Fuchs'), go: 'ueber-mich/index.html' }
+      { l: t('Newsletter gratis lesen', 'Read the newsletter for free'), go: 'newsletter/index.html' }
     ]
   };
 
