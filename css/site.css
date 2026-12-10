@@ -402,3 +402,16 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .link-arrow:hover { text-decoration: underline; }
 .panel .btn--lg { margin-top: 6px; }
 @media (max-width: 520px) { .tab { padding: 10px 12px; font-size: 14.5px; } }
+
+/* ---- Schlichte Unterseite --------------------------------------------------- */
+.subhero--compact .wrap { padding-top: 48px; padding-bottom: 40px; }
+.subhero__title--sm { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: clamp(22px, 3vw, 30px); line-height: 1.2; margin: 0; text-transform: none; letter-spacing: 0; }
+.subhero--compact .tabs { margin-top: 22px; }
+.simple .wrap { max-width: 860px; padding-top: 48px; padding-bottom: 72px; }
+.simple .notice { margin-bottom: 20px; }
+.simple__card .checklist { margin-bottom: 22px; }
+.simple__card .checklist li { font-size: 16px; padding-top: 12px; padding-bottom: 12px; }
+.simple__card .checklist li:first-child { border-top: 0; }
+.simple .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; margin-bottom: 28px; }
+.simple__note { font-size: 15.5px; color: var(--muted); margin: 0; }
+@media (max-width: 560px) { .simple .steps { grid-template-columns: 1fr; } }
