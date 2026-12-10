@@ -447,3 +447,4 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
   .home__intro { grid-template-columns: 1fr; }
   .home__portrait { width: 140px; }
 }
+.home__portrait { isolation: isolate; }
