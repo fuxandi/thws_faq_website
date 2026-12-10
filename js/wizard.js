@@ -13,22 +13,22 @@
     q: t('Wie kann ich Ihnen helfen?', 'What can I help you with?'),
     opts: [
       { sep: t('Termin oder Anfrage', 'Appointment or request') },
-      { l: t('Sprechstunde buchen', 'Book office hours'), s: t('Für persönliche Anliegen, z. B. Ihre Abschlussarbeit', 'For personal matters, e.g. your thesis'),
+      { l: t('Sprechstunde buchen', 'Book office hours'), 
         a: t('Die Sprechstunde ist für persönliche Anliegen gedacht, die diese Seite nicht beantwortet. Schauen Sie bei Fragen zu Vorlesungen, Abschlussarbeiten oder Schwerpunkt bitte zuerst auf den jeweiligen Seiten nach.', 'Office hours are for personal matters this site does not answer. For questions on courses, theses or the major, please check the relevant pages first.'),
         acts: [[t('Sprechstunde buchen', 'Book office hours'), 'sprechstunde/index.html'], [t('Doch erst Vorlesungen ansehen', 'See courses first'), 'lehre/index.html']] },
       { l: t('Termin zur Klausureinsicht', 'Book a post-exam review'), s: t('Nur einmal zu Beginn des Semesters', 'Only once, at the start of the semester'),
         a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
       { sep: t('Informieren', 'Learn more') },
-      { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), s: t('Anmeldung und Betreuung', 'Registration and supervision'),
+      { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), 
         q: t('Was möchten Sie wissen?', 'What would you like to know?'),
         opts: [
           { l: t('Wie melde ich mich an?', 'How do I register?'), a: t('Keine formelle Bewerbung: Sie füllen ein Formular aus, eine erste Themenidee genügt. Einmal pro Semester gibt es eine Frist, alle bekommen am selben Tag Rückmeldung.', 'No formal application: you fill in a form; a first topic idea is enough. There is one deadline per semester and everyone hears back on the same day.'), acts: [[t('Zur Anmeldung', 'Registration'), 'abschlussarbeiten/index.html#anmeldung']] },
           { l: t('Wie läuft die Betreuung?', 'How does supervision work?'), a: t('Von der Zusage über das erste Gespräch, Exposé und Anmeldung bis zur Defense, begleitet vom Bachelor-Seminar. Ab Anmeldung haben Sie fünf Monate.', 'From acceptance via the first meeting, proposal and registration to the defense, accompanied by the bachelor seminar. From registration you have five months.'), acts: [[t('Zur Betreuung', 'Supervision'), 'abschlussarbeiten/index.html#betreuung']] },
           { l: t('Welche Themen gehen?', 'Which topics work?'), a: t('Marketing, Vertrieb und Strategie, z. B. KI im Marketing, MarTech, Kundenverhalten oder Social Media. Gern mit einem Unternehmen als Praxispartner.', 'Marketing, sales and strategy, e.g. AI in marketing, MarTech, customer behavior or social media. A company partner is welcome.'), acts: [[t('Themenfelder ansehen', 'See topic areas'), 'abschlussarbeiten/index.html#anmeldung']] }
         ] },
-      { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), s: t('Winter- und Sommersemester', 'Winter and summer semester'), go: 'lehre/index.html' },
-      { l: t('Infos zu den Schwerpunkten Marketing', 'About the marketing majors'), s: t('Auf Deutsch oder Englisch', 'In German or English'),
+      { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), go: 'lehre/index.html' },
+      { l: t('Infos zu den Schwerpunkten Marketing', 'About the marketing majors'), 
         q: t('Welcher Schwerpunkt interessiert Sie?', 'Which major interests you?'),
         opts: [
           { l: t('Marketing (deutscher Schwerpunkt)', 'Marketing (German-taught major)'), a: t('Der deutsche Schwerpunkt Marketing: modernes Marketing mit KI, MarTech und Agentic Marketing, dazu Praxisprojekte mit Unternehmen aus der Region.', 'The German marketing major: modern marketing with AI, MarTech and agentic marketing, plus hands-on projects with regional companies.'), acts: [[t('Mehr zum Schwerpunkt', 'More on the major'), 'schwerpunkt/index.html']] },
@@ -36,8 +36,8 @@
           { l: t('Wie melde ich mich an?', 'How do I sign up?'), a: t('Spätestens im fünften Semester wählen Sie zwei von 19 Schwerpunkten, über die offizielle Schwerpunktwahl der Fakultät. Eine Bewerbung bei mir ist nicht nötig; Termine und Fristen kündigt der Fakultätsservice an.', 'By your fifth semester you choose two of 19 majors via the faculty\'s official major selection. No need to apply to me; the faculty office announces dates and deadlines.'), acts: [[t('Mehr zu den Schwerpunkten', 'More on the majors'), 'schwerpunkt/index.html']] },
           { l: t('Ich bin unsicher', 'I am not sure'), a: t('Beide führen ins moderne Marketing; der englische Major bringt zusätzlich Vertrieb und internationale Kommilitonen. Der Vergleich auf der Seite hilft bei der Entscheidung.', 'Both lead into modern marketing; the English major adds sales and international classmates. The comparison on the page helps you decide.'), acts: [[t('Zum Vergleich', 'Comparison'), 'schwerpunkt/index.html']] }
         ] },
-      { l: t('Newsletter Future of Marketing', 'Newsletter Future of Marketing'), s: t('Premium-Inhalte gratis für Studierende', 'Premium content free for students'), go: 'newsletter/index.html' },
-      { l: t('Vita Prof. Dr. Andreas Fuchs', 'CV Prof. Dr. Andreas Fuchs'), s: t('Werdegang, Forschung, Bücher', 'Background, research, books'), go: 'ueber-mich/index.html' }
+      { l: t('Newsletter Future of Marketing', 'Newsletter Future of Marketing'), b: t('Premium gratis für Studierende', 'Premium free for students'), go: 'newsletter/index.html' },
+      { l: t('Vita Prof. Dr. Andreas Fuchs', 'CV Prof. Dr. Andreas Fuchs'), go: 'ueber-mich/index.html' }
     ]
   };
 
