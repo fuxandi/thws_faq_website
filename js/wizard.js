@@ -19,7 +19,7 @@
       { l: t('Termin zur Klausureinsicht', 'Book a post-exam review'), s: t('Nur einmal zu Beginn des Semesters', 'Only once, at the start of the semester'),
         a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
-      { l: t('Ihre Abschlussarbeit bei Prof. Fuchs', 'Your thesis with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), s: t('Noch freie Plätze fürs Sommersemester 2027', 'Places still available for summer semester 2027'),
+      { l: t('Ihre Abschlussarbeit bei Prof. Fuchs', 'Your thesis with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), s: t('Anmeldung über ein kurzes Formular', 'Register via a short form'),
         a: t('Sie melden sich über ein kurzes Formular an, eine erste Themenidee genügt. Für das Sommersemester 2027 gibt es noch freie Plätze.', 'You register via a short form; a first topic idea is enough. There are still places available for summer semester 2027.'),
         acts: [[t('Alles zur Anmeldung', 'All about registration'), 'abschlussarbeiten/index.html#anmeldung'], [t('Anmeldeformular', 'Registration form'), APPLY, 1]] },
       { sep: t('Informieren', 'Learn more') },
