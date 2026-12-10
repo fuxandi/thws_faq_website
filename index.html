@@ -29,15 +29,23 @@
 
 <main>
 <section class="home">
-  <img class="home__bg" src="img/live-closeup.webp" alt="" width="1400" height="933">
-  <div class="home__scrim"></div>
+  <div class="home__glow" aria-hidden="true"></div>
   <div class="wrap home__grid">
     <div class="home__intro">
-      <img class="home__photo" src="img/about.webp" alt="Prof. Dr. Andreas Fuchs" width="120" height="120">
-      <div class="eyebrow eyebrow-line eyebrow--on-blue"><span class="de-only">Für Studierende der THWS</span><span class="en-only">For THWS students</span></div>
-      <h1 class="display home__title"><span class="de-only">Willkommen bei Prof. Fuchs' FAQ.</span><span class="en-only">Welcome to Prof. Fuchs' FAQ.</span></h1>
-      <p class="home__lead"><span class="de-only">Hier erfahren Sie alles über meine Vorlesungen, Abschlussarbeiten bei mir und den Schwerpunkt Marketing. Klicken Sie sich einfach durch.</span><span class="en-only">Here you can learn all about my courses, writing your thesis with me and the marketing major. Just click your way through.</span></p>
-      <p class="home__meta"><span class="de-only">Büro: Raum S.3.11, Sanderring 8a, 97070 Würzburg</span><span class="en-only">Office: room S.3.11, Sanderring 8a, 97070 Würzburg</span></p>
+      <figure class="home__portrait">
+        <img src="img/about.webp" alt="Prof. Dr. Andreas Fuchs" width="1024" height="1024">
+        <figcaption><strong>Prof. Dr. Andreas Fuchs</strong><span><span class="de-only">Marketing &amp; Digital Business · THWS</span><span class="en-only">Marketing &amp; Digital Business · THWS</span></span></figcaption>
+      </figure>
+      <div class="home__text">
+        <div class="eyebrow eyebrow-line eyebrow--on-blue"><span class="de-only">Für Studierende</span><span class="en-only">For students</span></div>
+        <h1 class="display home__title"><span class="de-only">Willkommen bei Prof. Fuchs' FAQ.</span><span class="en-only">Welcome to Prof. Fuchs' FAQ.</span></h1>
+        <p class="home__lead"><span class="de-only">Vorlesungen, Abschlussarbeiten, Schwerpunkt Marketing: Hier finden Sie die Antworten. Rechts einfach Ihr Anliegen wählen.</span><span class="en-only">Courses, theses, marketing major: find your answers here. Just pick your request on the right.</span></p>
+        <ul class="home__facts">
+          <li><span class="de-only">Auf Deutsch und Englisch</span><span class="en-only">In German and English</span></li>
+          <li><span class="de-only">120+ betreute Abschlussarbeiten</span><span class="en-only">120+ theses supervised</span></li>
+          <li><span class="de-only">Büro S.3.11, Sanderring 8a, Würzburg</span><span class="en-only">Office S.3.11, Sanderring 8a, Würzburg</span></li>
+        </ul>
+      </div>
     </div>
     <div class="form-card" id="wizard" aria-live="polite">
       <div class="form-card__kicker"><span class="de-only">Wie kann ich Ihnen helfen?</span><span class="en-only">What can I help you with?</span></div>
