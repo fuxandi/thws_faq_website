@@ -631,3 +631,4 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .care-wish { background: #E7EEF8; border-radius: 14px; padding: 16px 20px; font-size: 16px; line-height: 1.55; color: var(--ink); margin: 0 0 8px; }
 .simple__h--gap { margin-top: 44px; }
 @media (max-width: 700px) { .care-grid { grid-template-columns: 1fr; } }
+.care__link { display: inline-block; margin-top: 12px; font-weight: 700; font-size: 15px; color: var(--blue); text-decoration: none; } .care__link:hover { text-decoration: underline; }
