@@ -448,3 +448,10 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
   .home__portrait { width: 140px; }
 }
 .home__portrait { isolation: isolate; }
+/* Porträt: ganzes Bild zeigen, Namensschild unter dem Foto */
+.home__portrait img { aspect-ratio: 1 / 1; object-position: 50% 30%; }
+.home__portrait figcaption { position: static; margin-top: 12px; background: rgba(255,255,255,.1); color: #fff; box-shadow: none; border: 1px solid rgba(255,255,255,.18); }
+.home__portrait figcaption strong { color: #fff; }
+.home__portrait figcaption span { color: var(--on-blue-2); }
+.home__portrait::before { inset: 14px -14px auto 14px; aspect-ratio: 1 / 1; height: auto; }
+@media (max-width: 900px) { .home__portrait figcaption { display: none; } }
