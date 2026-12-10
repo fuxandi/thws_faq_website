@@ -138,10 +138,19 @@ document.addEventListener('submit', function (e) {
   e.preventDefault();
   var name = (f.elements.name.value || '').trim(), mail = (f.elements.mail.value || '').trim();
   var hint = f.querySelector('.form-hint');
-  if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { if (hint) hint.hidden = false; return; }
+  var consent = f.elements.consent && f.elements.consent.checked;
+  if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail) || !consent) { if (hint) hint.hidden = false; return; }
   if (hint) hint.hidden = true;
   var body = 'Hallo Herr Fuchs,\n\nich studiere bei Ihnen und möchte gern die Premium-Inhalte von Future of Marketing lesen.\n\nName: ' + name + '\nE-Mail für den Newsletter: ' + mail + '\n\nVielen Dank!';
-  location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent('Premium-Zugang Newsletter: ' + name) + '&body=' + encodeURIComponent(body);
+  var subject = 'Premium-Zugang Newsletter: ' + name, key = f.getAttribute('data-key');
+  var mailto = function () { location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body); };
+  if (!key) return mailto();
+  var btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+  fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({ access_key: key, subject: subject, from_name: 'Website Newsletter', replyto: mail, Name: name, 'E-Mail': mail, Einwilligung: 'Ja, Anmeldung zum Newsletter Future of Marketing' }) })
+    .then(function (r) { return r.json(); })
+    .then(function (j) { if (!j.success) throw 0; f.querySelectorAll('.field-row, .check, button').forEach(function (el) { el.style.display = 'none'; }); var ok = f.querySelector('.form-ok'); if (ok) ok.hidden = false; })
+    .catch(function () { btn.disabled = false; mailto(); });
 });
 
 // Anmeldeformular Abschlussarbeit: per Web3Forms an andreas.fuchs@thws.de (Schlüssel in data-key), sonst mailto
