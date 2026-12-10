@@ -533,3 +533,11 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .notice--open .notice__title { font-size: 20px; color: #1E6B3D; }
 .home__logo { display: block; width: 300px; max-width: 80%; height: auto; margin-top: 32px; opacity: .95; }
 .opt__badge { background: #D6E7FB; color: #1d4e9c; border: 1px solid #A9C9F0; }
+/* Mobil: Startseite einspaltig (überschreibt die spätere Desktop-Regel) */
+@media (max-width: 900px) {
+  .home__grid { grid-template-columns: 1fr; gap: 32px; }
+  .home__text .home__lead { font-size: 17px; }
+  .home__logo { width: 240px; margin-top: 22px; }
+}
+@media (max-width: 520px) { .form-card { padding: 22px 18px; } .places-pill { font-size: 15px; } }
+@media (max-width: 900px) { .about__photo { max-width: 260px; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 20%; border-radius: 50%; margin: 0 auto; display: block; height: auto; } }
