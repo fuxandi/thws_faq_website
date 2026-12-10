@@ -185,3 +185,36 @@ document.addEventListener('submit', function (e) {
     .then(function (j) { if (!j.success) throw 0; f.querySelectorAll('.field, .field-row, .check, button').forEach(function (el) { el.hidden = true; el.style.display = 'none'; }); okMsg.hidden = false; })
     .catch(function () { btn.disabled = false; if (hint) { hint.hidden = false; hint.textContent = 'Senden hat nicht geklappt. Bitte schreiben Sie an andreas.fuchs@thws.de.'; } });
 });
+
+// Newsletter-Artikel: Tabs Neueste/Top + aktueller Stand von speaking.futureofmarketing.de/data/posts.json
+(function () {
+  var tabs = document.querySelectorAll('.arts-tab');
+  if (!tabs.length) return;
+  tabs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      tabs.forEach(function (x) { var on = x === b; x.classList.toggle('is-active', on); x.setAttribute('aria-selected', String(on)); });
+      document.querySelectorAll('[data-arts-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-arts-panel') !== b.getAttribute('data-arts'); });
+    });
+  });
+  var first = document.querySelector('[data-src]'); if (!first || !window.fetch) return;
+  var SPK = 'https://speaking.futureofmarketing.de', MON = ['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sept.','Okt.','Nov.','Dez.'];
+  var en = function () { return document.documentElement.lang === 'en' || document.body.classList.contains('lang-en'); };
+  function span(c, t) { var e = document.createElement('span'); e.className = c; if (t != null) e.textContent = t; return e; }
+  function bi(de, enT) { var w = document.createElement('span'); var a = span('de-only', de), b = span('en-only', enT); w.appendChild(a); w.appendChild(b); return w; }
+  function card(p) {
+    var a = document.createElement('a'); a.className = 'art'; a.href = p.url; a.target = '_blank'; a.rel = 'noopener';
+    var im = span('art__img'), img = document.createElement('img'); img.src = /^https?:/.test(p.image) ? p.image : SPK + '/' + p.image.replace(/^\//, ''); img.alt = ''; img.loading = 'lazy'; img.width = 480; img.height = 320; im.appendChild(img);
+    if (p.paid) { var bd = span('art__badge'); bd.appendChild(bi('Premium · für Sie gratis', 'Premium · free for you')); im.appendChild(bd); }
+    var body = span('art__body'), d = p.date.split('-'), t = document.createElement('time'); t.className = 'art__date'; t.dateTime = p.date; t.textContent = (+d[2]) + '. ' + MON[+d[1] - 1] + ' ' + d[0];
+    body.appendChild(t); body.appendChild(span('art__title', p.title)); body.appendChild(span('art__sub', p.subtitle || ''));
+    var more = span('art__more'); more.appendChild(bi('Weiterlesen ↗', 'Read more ↗')); body.appendChild(more);
+    a.appendChild(im); a.appendChild(body); return a;
+  }
+  fetch(first.getAttribute('data-src'), { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d) return;
+    ['latest', 'top'].forEach(function (k) {
+      var panel = document.querySelector('[data-arts-panel="' + k + '"]'); if (!panel || !d[k] || !d[k].length) return;
+      panel.textContent = ''; d[k].forEach(function (p) { panel.appendChild(card(p)); });
+    });
+  }).catch(function () {});
+})();
