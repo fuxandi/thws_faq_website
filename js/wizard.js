@@ -1,7 +1,7 @@
 // Klick-Assistent auf der Startseite: Anliegen -> Folgefrage -> Antwort mit Aktionen
 {
   const CAL = 'https://calendly.com/prof_fuchs/sprechstunde';
-  const FORM = 'https://calendly.com/d/g7p-6k5-4mf';
+  const FORM = 'https://calendly.com/prof_fuchs/klausureinsicht_prof_fuchs';
   const APPLY = 'https://app.notion.com/p/1471472810d48357a38381fd93acc443';
   const VP = 'https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html';
   const t = (de, en) => ({ de, en });
@@ -17,7 +17,7 @@
         a: t('Die Sprechstunde ist für persönliche Anliegen gedacht, die diese Seite nicht beantwortet. Schauen Sie bei Fragen zu Vorlesungen, Abschlussarbeiten oder Schwerpunkt bitte zuerst auf den jeweiligen Seiten nach.', 'Office hours are for personal matters this site does not answer. For questions on courses, theses or the major, please check the relevant pages first.'),
         acts: [[t('Sprechstunde buchen', 'Book office hours'), 'sprechstunde/index.html'], [t('Doch erst Vorlesungen ansehen', 'See courses first'), 'lehre/index.html']] },
       { l: t('Termin zur Klausureinsicht', 'Book a post-exam review'), s: t('Nur einmal zu Beginn des Semesters', 'Only once, at the start of the semester'),
-        a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
+        a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür direkt einen Termin.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot directly.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
       { sep: t('Informieren', 'Learn more') },
       { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), 
