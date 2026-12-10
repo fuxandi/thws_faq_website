@@ -338,3 +338,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .booking-intro { font-size: 16px; line-height: 1.55; color: var(--muted); margin: 0 0 20px; }
 .booking__lead a { color: #fff; text-decoration: underline; }
 .cta-row__note a { color: var(--blue); font-weight: 600; }
+
+/* ---- Startseite (FAQ) ------------------------------------------------------ */
+.nav-link.is-active { color: var(--blue); }
+.home { position: relative; background: var(--ink-blue); color: #fff; overflow: hidden; min-height: calc(100vh - 140px); display: flex; align-items: center; }
+.home__bg { position: absolute; left: 0; top: 0; width: 60%; height: 100%; object-fit: cover; object-position: 50% 25%; opacity: .5; }
+.home__scrim { position: absolute; inset: 0; background: linear-gradient(to right, rgba(15,46,94,.55) 0%, rgba(15,46,94,.85) 40%, var(--ink-blue) 62%); }
+.home .wrap { position: relative; width: 100%; padding-top: 72px; padding-bottom: 72px; }
+.home__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 56px; align-items: center; }
+.home__photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; border: 4px solid rgba(255,255,255,.9); box-shadow: 0 14px 30px -12px rgba(0,0,0,.5); display: block; margin-bottom: 26px; }
+.home__title { font-weight: 900; line-height: .98; font-size: clamp(36px, 5.4vw, 58px); margin: 18px 0 20px; }
+.home__lead { font-size: 20px; line-height: 1.55; color: var(--on-blue-1); margin: 0 0 22px; max-width: 480px; }
+.home__meta { font-size: 14.5px; color: var(--on-blue-2); margin: 0; }
+.home .form-card { box-shadow: 0 30px 60px -30px rgba(0,0,0,.6); }
+.home .form-card__kicker { margin-bottom: 16px; }
+.opt { color: inherit; }
+@media (max-width: 900px) {
+  .home__grid { grid-template-columns: 1fr; gap: 32px; }
+  .home__bg { width: 100%; opacity: .25; }
+  .home__scrim { background: rgba(15,46,94,.7); }
+  .home .wrap { padding-top: 48px; padding-bottom: 48px; }
+}
+.course-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 720px) { .course-list { grid-template-columns: 1fr; } }

@@ -4,237 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prof. Fuchs · FAQ für Studierende</title>
-<meta name="claude:search" content="Schlichte FAQ-Seite eines Marketing-Professors für Studierende: Auf die Frage „Wie kann ich Ihnen helfen?“ wählen sie ein Anliegen wie Sprechstunde, Abschlussarbeit, Lehrveranstaltungen oder Klausureinsicht und klappen die Antwort mit Links auf. Eingebettete Calendly-Buchung, DE/EN-Umschalter. Hilfeseite, Studierenden-FAQ.">
-<meta name="description" content="FAQ für Studierende von Prof. Dr. Andreas Fuchs (THWS Business School): Sprechstunde buchen, Abschlussarbeiten, Lehrveranstaltungen, Schwerpunkt Marketing, Klausureinsicht und eLearning.">
-<meta name="robots" content="index, follow">
+<meta name="claude:search" content="Startseite einer Professoren-Website im Stil eines FAQ: Auf die Frage „Wie kann ich Ihnen helfen?“ wählen Studierende ihr Anliegen und kommen auf die passende Unterseite. Website eines Marketing-Professors für Studierende der THWS mit blauem Design, Menüleiste und DE/EN-Umschalter.">
+<meta name="description" content="FAQ für Studierende von Prof. Dr. Andreas Fuchs (THWS Business School): Sprechstunde, Abschlussarbeiten, Klausureinsicht, eLearning, Vorlesungen und Schwerpunkt Marketing.">
 <meta name="theme-color" content="#1D4E9C">
 <link rel="canonical" href="https://professor.futureofmarketing.de/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/libre-franklin-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face { font-family: 'Libre Franklin'; font-weight: 600 900; font-display: swap; src: url(fonts/libre-franklin-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Libre Franklin'; font-weight: 600 900; font-display: swap; src: url(fonts/libre-franklin-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+A720-A7FF; }
-@font-face { font-family: 'Roboto'; font-weight: 400 900; font-display: swap; src: url(fonts/roboto-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Roboto'; font-weight: 400 900; font-display: swap; src: url(fonts/roboto-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+A720-A7FF; }
-
-:root { --blue: #1D4E9C; --blue-deep: #153C7A; --ink-blue: #0F2E5E; --cyan: #7BC4E8; --paper: #F4F6F9; --ink: #111827; --muted: #4B5563; --line: #E3E7ED; }
-* { box-sizing: border-box; }
-html, body { margin: 0; }
-body { font-family: 'Roboto', sans-serif; background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; line-height: 1.55; }
-a { color: var(--blue); font-weight: 600; }
-a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
-
-/* Sprache */
-.en { display: none; }
-[data-lang="en"] .de { display: none !important; }
-[data-lang="en"] .en { display: inline !important; }
-[data-lang="de"] .lang-de, [data-lang="en"] .lang-en { background: var(--blue); color: #fff; }
-
-.page { max-width: 1080px; margin: 0 auto; padding: 48px 24px 32px; }
-.card { display: grid; grid-template-columns: 360px 1fr; background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 50px -35px rgba(15,46,94,.35); }
-
-/* linke Spalte */
-.intro { padding: 44px 40px; border-right: 1px solid var(--line); }
-.intro__photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; display: block; margin-bottom: 22px; }
-.intro__name { font-size: 14px; font-weight: 700; color: var(--muted); margin: 0 0 6px; }
-.intro__title { font-family: 'Libre Franklin', sans-serif; font-weight: 900; font-size: 26px; line-height: 1.15; color: var(--ink-blue); margin: 0 0 18px; }
-.intro__text { font-size: 16.5px; color: var(--muted); margin: 0 0 26px; }
-.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
-.lang button { border: 0; background: transparent; padding: 7px 14px; font: 700 13px 'Roboto', sans-serif; color: var(--muted); cursor: pointer; }
-.intro__meta { margin-top: 28px; font-size: 13.5px; color: var(--muted); }
-
-/* rechte Spalte: Anliegen */
-.help { padding: 44px 44px 36px; }
-.help__q { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 19px; color: var(--ink-blue); margin: 0 0 18px; }
-.opt { border: 1.5px solid var(--line); border-radius: 12px; margin-bottom: 10px; background: #fff; transition: border-color .15s ease; }
-.opt:hover, .opt[open] { border-color: var(--blue); }
-.opt summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 18px; font-weight: 700; font-size: 16px; color: var(--ink); }
-.opt summary::-webkit-details-marker { display: none; }
-.opt summary::after { content: "+"; font-size: 22px; font-weight: 400; color: var(--blue); line-height: 1; transition: transform .2s ease; }
-.opt[open] summary::after { transform: rotate(45deg); }
-.opt__body { padding: 0 18px 18px; font-size: 15.5px; color: var(--muted); }
-.opt__body p { margin: 0 0 12px; }
-.opt__body ul { margin: 0 0 14px; padding-left: 20px; }
-.opt__body li { margin-bottom: 4px; }
-.opt__body strong { color: var(--ink); }
-.btn { display: inline-flex; align-items: center; gap: 6px; padding: 11px 18px; border-radius: 10px; border: 0; background: var(--blue); color: #fff; font: 700 15px 'Roboto', sans-serif; text-decoration: none; cursor: pointer; }
-.btn:hover { background: var(--blue-deep); }
-.btn--line { background: #fff; color: var(--blue); border: 1.5px solid var(--line); }
-.btn--line:hover { background: var(--paper); }
-.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
-.note { font-size: 13px; margin: 10px 0 0; }
-.status { background: #FFF6E6; border-radius: 10px; padding: 10px 14px; color: #7A4F00; font-size: 14.5px; }
-.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.cols h4 { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--blue); }
-.embed iframe { display: block; width: 100%; height: 700px; border: 0; border-radius: 10px; margin-top: 4px; }
-
-footer { max-width: 1080px; margin: 0 auto; padding: 0 24px 40px; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 13.5px; color: var(--muted); }
-footer a { color: var(--muted); font-weight: 500; }
-
-@media (max-width: 820px) {
-  .page { padding: 16px 12px; }
-  .card { grid-template-columns: 1fr; }
-  .intro { border-right: 0; border-bottom: 1px solid var(--line); padding: 28px 22px; }
-  .help { padding: 24px 16px; }
-  .cols { grid-template-columns: 1fr; }
-}
-</style>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body data-lang="de">
 
-<main class="page">
-  <div class="card">
-    <aside class="intro">
-      <img class="intro__photo" src="img/about.webp" alt="Prof. Dr. Andreas Fuchs" width="84" height="84">
-      <p class="intro__name">Prof. Dr. Andreas Fuchs · THWS Business School</p>
-      <h1 class="intro__title"><span class="de">Willkommen bei Prof. Fuchs' FAQ</span><span class="en">Welcome to Prof. Fuchs' FAQ</span></h1>
-      <p class="intro__text"><span class="de">Wie kann ich Ihnen helfen? Bitte wählen Sie Ihr Anliegen. Dort finden Sie die Antwort oder können direkt einen Termin buchen.</span><span class="en">What can I help you with? Please pick your request. You will find the answer there or can book a slot right away.</span></p>
-      <div class="lang" role="group" aria-label="Sprache / Language">
-        <button type="button" class="lang-de" data-lang-set="de">Deutsch</button>
-        <button type="button" class="lang-en" data-lang-set="en">English</button>
-      </div>
-      <p class="intro__meta"><span class="de">Büro: Raum S.3.11, Sanderring 8a, 97070 Würzburg</span><span class="en">Office: room S.3.11, Sanderring 8a, 97070 Würzburg</span></p>
-    </aside>
-
-    <section class="help">
-      <h2 class="help__q"><span class="de">Grund Ihrer Anfrage</span><span class="en">Reason for your request</span></h2>
-
-      <details class="opt" name="faq" id="sprechstunde">
-        <summary><span class="de">Sprechstunde buchen</span><span class="en">Book office hours</span></summary>
-        <div class="opt__body">
-          <p><span class="de">Wählen Sie einen freien Termin, auf Deutsch oder Englisch. Bitte notieren Sie Ihre Frage kurz bei der Buchung.</span><span class="en">Pick a free slot, in German or English. Please note your question briefly when booking.</span></p>
-          <div class="embed" id="embed">
-            <div class="actions">
-              <button type="button" class="btn" id="load-cal"><span class="de">Freie Termine anzeigen</span><span class="en">Show free slots</span></button>
-              <a class="btn btn--line" href="https://calendly.com/prof_fuchs/sprechstunde" target="_blank" rel="noopener"><span class="de">In neuem Tab öffnen</span><span class="en">Open in new tab</span> ↗</a>
-            </div>
-            <p class="note"><span class="de">Der Kalender kommt von Calendly und lädt erst nach Ihrem Klick.</span><span class="en">The calendar is provided by Calendly and only loads after your click.</span></p>
-          </div>
-        </div>
-      </details>
-
-      <details class="opt" name="faq" id="abschlussarbeiten">
-        <summary><span class="de">Abschlussarbeit schreiben</span><span class="en">Writing your thesis</span></summary>
-        <div class="opt__body">
-          <p><span class="de">Ich betreue jedes Semester ausgewählte Bachelor- und Masterarbeiten in Marketing, Vertrieb und Strategie, z. B. zu KI, MarTech, Kundenverhalten oder Social Media. Auf Deutsch oder Englisch.</span><span class="en">Every semester I supervise a select number of Bachelor's and Master's theses in marketing, sales and strategy, e.g. on AI, MarTech, customer behavior or social media. In German or English.</span></p>
-          <ul>
-            <li><span class="de"><strong>Bewerben</strong> über das Formular, mit einer ersten Themenidee</span><span class="en"><strong>Apply</strong> via the form, with a first topic idea</span></li>
-            <li><span class="de"><strong>Rückmeldung</strong> an einem festen Termin für alle</span><span class="en"><strong>Hear back</strong> on one fixed date for everyone</span></li>
-            <li><span class="de"><strong>Exposé und Anmeldung</strong>, danach fünf Monate Bearbeitungszeit</span><span class="en"><strong>Proposal and registration</strong>, then five months to write</span></li>
-            <li><span class="de"><strong>Bachelor-Seminar</strong> (online) begleitet Sie bis zur Abgabe, am Ende steht eine kurze Defense</span><span class="en"><strong>Bachelor seminar</strong> (online) guides you to submission, followed by a short defense</span></li>
-          </ul>
-          <!-- STATUS: jedes Semester anpassen -->
-          <p class="status"><span class="de">Die Bewerbungsrunde für das Sommersemester 2027 ist abgeschlossen. Die nächste Runde startet vor dem Wintersemester 2027/28.</span><span class="en">Applications for summer semester 2027 are closed. The next round opens ahead of winter semester 2027/28.</span></p>
-          <div class="actions">
-            <!-- BEWERBUNGSLINK -->
-            <a class="btn" href="https://app.notion.com/p/1471472810d48357a38381fd93acc443" target="_blank" rel="noopener"><span class="de">Zum Bewerbungsformular</span><span class="en">Application form</span> ↗</a>
-          </div>
-        </div>
-      </details>
-
-      <details class="opt" name="faq" id="lehre">
-        <summary><span class="de">Meine Lehrveranstaltungen</span><span class="en">My courses</span></summary>
-        <div class="opt__body">
-          <div class="cols">
-            <div>
-              <h4><span class="de">Wintersemester</span><span class="en">Winter semester</span></h4>
-              <ul>
-                <li><span class="de">Digitales Marketing mit Projektgruppe</span><span class="en">Digital Marketing with project group</span></li>
-                <li>Sales Management / CRM</li>
-                <li><span class="de">Marketing (Grundstudium)</span><span class="en">Marketing (foundation)</span></li>
-                <li>Principles of Marketing</li>
-                <li><span class="de">Bachelor-Seminar</span><span class="en">Bachelor seminar</span></li>
-              </ul>
-            </div>
-            <div>
-              <h4><span class="de">Sommersemester</span><span class="en">Summer semester</span></h4>
-              <ul>
-                <li><span class="de">Marketing (Grundstudium)</span><span class="en">Marketing (foundation)</span></li>
-                <li><span class="de">Marketingkommunikation</span><span class="en">Marketing Communications</span></li>
-                <li><span class="de">Markt- und Konsumforschung</span><span class="en">Market and Consumer Research</span></li>
-                <li><span class="de">Bachelor-Seminar</span><span class="en">Bachelor seminar</span></li>
-              </ul>
-            </div>
-          </div>
-          <div class="actions">
-            <a class="btn" href="lehre/index.html"><span class="de">Was Sie in den Vorlesungen erwartet</span><span class="en">What to expect in each course</span> →</a>
-            <a class="btn btn--line" href="https://business.thws.de/fileadmin/share/vlplan_planungsphase_dozenten/fuchsa.html" target="_blank" rel="noopener"><span class="de">Vorlesungsplan</span><span class="en">Timetable</span> ↗</a>
-          </div>
-        </div>
-      </details>
-
-      <details class="opt" name="faq" id="schwerpunkt">
-        <summary><span class="de">Schwerpunkt Marketing (Deutsch und Englisch)</span><span class="en">Marketing major (German and English)</span></summary>
-        <div class="opt__body">
-          <p><span class="de">Im Bachelor Betriebswirtschaft können Sie sich auf Marketing spezialisieren, in zwei Varianten:</span><span class="en">In the Bachelor in Business Administration you can specialise in marketing, in two versions:</span></p>
-          <ul>
-            <li><span class="de"><strong>Schwerpunkt Marketing (Deutsch):</strong> modernes Marketing mit KI, MarTech und Agentic Marketing, dazu Praxisprojekte mit Unternehmen aus der Region.</span><span class="en"><strong>Marketing major (German):</strong> modern marketing with AI, MarTech and agentic marketing, plus hands-on projects with regional companies.</span></li>
-            <li><span class="de"><strong>Marketing &amp; Sales Management (Englisch):</strong> Marketing- und Vertriebsmanagement auf Englisch, mit internationalen Dual-Degree-Studierenden und Projekten mit internationalen Unternehmen.</span><span class="en"><strong>Marketing &amp; Sales Management (English):</strong> marketing and sales management taught in English, with international dual-degree students and projects with international companies.</span></li>
-          </ul>
-          <p><span class="de">Module des englischen Majors können nicht parallel zum entsprechenden deutschen Modul belegt werden.</span><span class="en">Modules of the English major cannot be taken alongside the corresponding German module.</span></p>
-          <div class="actions">
-            <a class="btn btn--line" href="https://business.thws.de/bachelor-betriebswirtschaft/schwerpunkte/marketing-sales-management/" target="_blank" rel="noopener"><span class="de">Englischer Major auf der THWS-Seite</span><span class="en">English major on the THWS site</span> ↗</a>
-          </div>
-        </div>
-      </details>
-
-      <details class="opt" name="faq" id="klausureinsicht">
-        <summary><span class="de">Klausureinsicht</span><span class="en">Post-exam review</span></summary>
-        <div class="opt__body">
-          <p><span class="de">Die Einsicht findet in meinem Büro statt (Raum S.3.11, Sanderring 8a). Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.</span><span class="en">Reviews take place in my office (room S.3.11, Sanderring 8a). Book a slot and choose “Post-exam review”.</span></p>
-          <div class="actions"><a class="btn" href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener"><span class="de">Termin für Klausureinsicht</span><span class="en">Book a review</span> ↗</a></div>
-        </div>
-      </details>
-
-      <details class="opt" name="faq" id="elearning">
-        <summary><span class="de">Zugang zu eLearning (Moodle)</span><span class="en">Access to eLearning (Moodle)</span></summary>
-        <div class="opt__body">
-          <p><span class="de">Im Marketing-Grundstudium ist der Kurs in den ersten drei Wochen des Semesters offen. Im Schwerpunkt Marketing trage ich alle Teilnehmenden zu Semesterbeginn selbst ein. Fehlt Ihnen trotzdem der Zugang, melden Sie sich hier.</span><span class="en">In the first-year marketing course, enrolment is open for the first three weeks of the semester. In the marketing major I enrol all participants myself at the start. If you still lack access, let me know here.</span></p>
-          <div class="actions"><a class="btn" href="https://calendly.com/d/g7p-6k5-4mf" target="_blank" rel="noopener"><span class="de">Zugang anfragen</span><span class="en">Request access</span> ↗</a></div>
-        </div>
-      </details>
-
-      <details class="opt" name="faq" id="ueber-mich">
-        <summary><span class="de">Wer ich bin</span><span class="en">About me</span></summary>
-        <div class="opt__body">
-          <p><span class="de">Ich bin Professor für Marketing und Digital Business an der THWS. Vorher habe ich ein Unternehmen für Marketing-Automatisierung gegründet und in Marketing und Vertrieb eines großen Technologiekonzerns gearbeitet. Ich forsche zu KI, MarTech und Agentic Marketing, habe das Lehrbuch „MarTech, KI und Automatisierung“ (Springer Gabler) geschrieben und über 120 Abschlussarbeiten betreut.</span><span class="en">I am Professor of Marketing and Digital Business at THWS. Before that I co-founded a marketing automation company and worked in marketing and sales at a major technology group. I research AI, MarTech and agentic marketing, wrote the textbook “MarTech, AI and Automation” (Springer Gabler) and have supervised more than 120 theses.</span></p>
-          <div class="actions">
-            <a class="btn btn--line" href="https://www.linkedin.com/in/prof-andreas-fuchs/" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a class="btn btn--line" href="https://www.futureofmarketing.de" target="_blank" rel="noopener">Newsletter ↗</a>
-          </div>
-        </div>
-      </details>
-    </section>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand"><span class="brand__name">Prof. Dr. Andreas Fuchs</span><span class="brand__sub">THWS Business School · Marketing</span></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="abschlussarbeiten/index.html" class="nav-link"><span class="de-only">Abschlussarbeiten</span><span class="en-only">Theses</span></a><a href="sprechstunde/index.html" class="nav-link"><span class="de-only">Sprechstunde</span><span class="en-only">Office hours</span></a><a href="lehre/index.html" class="nav-link"><span class="de-only">Lehre</span><span class="en-only">Courses</span></a><a href="schwerpunkt/index.html" class="nav-link"><span class="de-only">Schwerpunkt</span><span class="en-only">Major</span></a><a href="ueber-mich/index.html" class="nav-link"><span class="de-only">Über mich</span><span class="en-only">About</span></a>
+      <div class="lang-toggle" role="group" aria-label="Sprache / Language"><button type="button" class="lang-de" data-lang-set="de">DE</button><button type="button" class="lang-en" data-lang-set="en">EN</button></div>
+      <a href="sprechstunde/index.html" class="nav-cta"><span class="de-only">Termin buchen</span><span class="en-only">Book a slot</span></a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menü"><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span></button>
+    </nav>
   </div>
+  <div id="mobile-menu" class="mobile-menu" hidden><a href="abschlussarbeiten/index.html"><span class="de-only">Abschlussarbeiten</span><span class="en-only">Theses</span></a><a href="sprechstunde/index.html"><span class="de-only">Sprechstunde</span><span class="en-only">Office hours</span></a><a href="lehre/index.html"><span class="de-only">Lehre</span><span class="en-only">Courses</span></a><a href="schwerpunkt/index.html"><span class="de-only">Schwerpunkt</span><span class="en-only">Major</span></a><a href="ueber-mich/index.html"><span class="de-only">Über mich</span><span class="en-only">About</span></a></div>
+</header>
+
+<main>
+<section class="home">
+  <img class="home__bg" src="img/live-closeup.webp" alt="" width="1400" height="933">
+  <div class="home__scrim"></div>
+  <div class="wrap home__grid">
+    <div class="home__intro">
+      <img class="home__photo" src="img/about.webp" alt="Prof. Dr. Andreas Fuchs" width="120" height="120">
+      <div class="eyebrow eyebrow-line eyebrow--on-blue"><span class="de-only">Für Studierende der THWS</span><span class="en-only">For THWS students</span></div>
+      <h1 class="display home__title"><span class="de-only">Willkommen bei Prof. Fuchs' FAQ.</span><span class="en-only">Welcome to Prof. Fuchs' FAQ.</span></h1>
+      <p class="home__lead"><span class="de-only">Wie kann ich Ihnen helfen? Bitte wählen Sie den Grund Ihrer Anfrage.</span><span class="en-only">What can I help you with? Please pick the reason for your request.</span></p>
+      <p class="home__meta"><span class="de-only">Büro: Raum S.3.11, Sanderring 8a, 97070 Würzburg</span><span class="en-only">Office: room S.3.11, Sanderring 8a, 97070 Würzburg</span></p>
+    </div>
+    <div class="form-card">
+      <div class="form-card__kicker"><span class="de-only">Grund Ihrer Anfrage</span><span class="en-only">Reason for your request</span></div>
+      <div class="opt-list">
+        <a class="opt" href="sprechstunde/index.html"><span class="opt__body"><span class="opt__title"><span class="de-only">Sprechstunde</span><span class="en-only">Office hours</span></span><span class="opt__text"><span class="de-only">Termin direkt online buchen</span><span class="en-only">Book a slot online</span></span></span><span class="opt__arrow" aria-hidden="true">→</span></a>
+        <a class="opt" href="abschlussarbeiten/index.html"><span class="opt__body"><span class="opt__title"><span class="de-only">Abschlussarbeiten</span><span class="en-only">Thesis</span></span><span class="opt__text"><span class="de-only">Bewerbung, Ablauf und Themen</span><span class="en-only">Application, process and topics</span></span></span><span class="opt__arrow" aria-hidden="true">→</span></a>
+        <a class="opt" href="sprechstunde/index.html#klausureinsicht"><span class="opt__body"><span class="opt__title"><span class="de-only">Klausureinsicht</span><span class="en-only">Post-exam review</span></span><span class="opt__text"><span class="de-only">Termin zur Einsicht Ihrer Klausur</span><span class="en-only">Slot to review your exam</span></span></span><span class="opt__arrow" aria-hidden="true">→</span></a>
+        <a class="opt" href="sprechstunde/index.html#elearning"><span class="opt__body"><span class="opt__title"><span class="de-only">Zugang eLearning</span><span class="en-only">Access to eLearning</span></span><span class="opt__text"><span class="de-only">Zugang zu meinen Moodle-Kursen</span><span class="en-only">Access to my Moodle courses</span></span></span><span class="opt__arrow" aria-hidden="true">→</span></a>
+        <a class="opt" href="lehre/index.html"><span class="opt__body"><span class="opt__title"><span class="de-only">Vorlesungen</span><span class="en-only">Lectures</span></span><span class="opt__text"><span class="de-only">Was ich im Winter- und Sommersemester lehre</span><span class="en-only">What I teach in winter and summer</span></span></span><span class="opt__arrow" aria-hidden="true">→</span></a>
+        <a class="opt" href="schwerpunkt/index.html"><span class="opt__body"><span class="opt__title"><span class="de-only">Schwerpunkt Marketing</span><span class="en-only">Marketing major</span></span><span class="opt__text"><span class="de-only">Auf Deutsch oder Englisch</span><span class="en-only">In German or English</span></span></span><span class="opt__arrow" aria-hidden="true">→</span></a>
+        <a class="opt" href="ueber-mich/index.html"><span class="opt__body"><span class="opt__title"><span class="de-only">Über mich</span><span class="en-only">About me</span></span><span class="opt__text"><span class="de-only">Wer ich bin und woran ich forsche</span><span class="en-only">Who I am and what I research</span></span></span><span class="opt__arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer>
-  <span>© 2026 Prof. Dr. Andreas Fuchs</span>
-  <a href="https://speaking.futureofmarketing.de/impressum/">Impressum</a>
-  <a href="https://speaking.futureofmarketing.de/datenschutz/"><span class="de">Datenschutz</span><span class="en">Privacy</span></a>
+<footer class="site-footer">
+  <div class="wrap">
+    <a href="index.html" class="footer-brand"><span class="footer-brand__name">Prof. Dr. Andreas Fuchs</span><span class="footer-brand__sub">THWS Business School · Würzburg</span></a>
+    <div class="footer-links">
+      <a href="index.html">FAQ</a>
+      <a href="https://speaking.futureofmarketing.de/impressum/">Impressum</a>
+      <a href="https://speaking.futureofmarketing.de/datenschutz/"><span class="de-only">Datenschutz</span><span class="en-only">Privacy</span></a>
+      <a href="https://www.linkedin.com/in/prof-andreas-fuchs/" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="copy">© 2026 Andreas Fuchs</span>
+    </div>
+  </div>
 </footer>
 
-<script>
-{
-  const body = document.body;
-  const setLang = l => { body.dataset.lang = l; document.documentElement.lang = l; try { localStorage.setItem('lang', l); } catch (e) {} };
-  let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
-  setLang(saved || ((navigator.language || 'de').startsWith('de') ? 'de' : 'en'));
-  document.querySelectorAll('[data-lang-set]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.langSet)));
-
-  // Calendly erst nach Klick laden
-  document.getElementById('load-cal').addEventListener('click', () => {
-    const f = document.createElement('iframe');
-    f.src = 'https://calendly.com/prof_fuchs/sprechstunde?embed_type=Inline&embed_domain=' + encodeURIComponent(location.hostname || 'professor.futureofmarketing.de');
-    f.title = 'Sprechstunde buchen';
-    document.getElementById('embed').replaceChildren(f);
-  });
-
-  // Direktlink auf ein Anliegen, z. B. #sprechstunde
-  const h = location.hash.slice(1), d = h && document.getElementById(h);
-  if (d && d.tagName === 'DETAILS') d.open = true;
-}
-</script>
+<script src="js/site.js"></script>
 </body>
 </html>
