@@ -518,3 +518,16 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 .moodle-link { margin: 22px 0 0; }
 .moodle-link .btn { text-decoration: none; }
 .ccard__detail .moodle-link a { color: #fff; }
+.simple__h { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 24px; color: var(--ink, #0f1b2d); margin: 0 0 10px; }
+.nl-form { margin: 4px 0 18px; }
+.nl-form .btn { margin-top: 4px; }
+/* Freie Plätze hervorheben */
+.opt__badge { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 3px 9px; border-radius: 999px; background: #2E9E5B; color: #fff; font-size: 11.5px; font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
+.places-pill { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 10px 18px; border-radius: 999px; background: #2E9E5B; color: #fff; font-weight: 700; font-size: 16px; box-shadow: 0 8px 22px -10px rgba(0,0,0,.45); }
+.places-pill:hover { background: #268a4e; }
+.places-pill__dot { width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px rgba(255,255,255,.3); animation: pp 1.8s ease-in-out infinite; }
+@keyframes pp { 50% { box-shadow: 0 0 0 8px rgba(255,255,255,0); } }
+@media (prefers-reduced-motion: reduce) { .places-pill__dot { animation: none; } }
+.subhero--compact .places-pill + .tabs { margin-top: 22px; }
+.notice--open { background: #E6F4EC; border-color: #A9D8BC; border-left: 6px solid #2E9E5B; }
+.notice--open .notice__title { font-size: 20px; color: #1E6B3D; }

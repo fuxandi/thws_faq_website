@@ -19,12 +19,12 @@
       { l: t('Termin zur Klausureinsicht', 'Book a post-exam review'), s: t('Nur einmal zu Beginn des Semesters', 'Only once, at the start of the semester'),
         a: t('Die Klausureinsicht ist nur einmal zu Beginn des Semesters möglich. Die Einsicht findet in meinem Büro statt: Raum S.3.11, Sanderring 8a, Würzburg. Buchen Sie dafür einen Termin und wählen Sie „Klausureinsicht“.', 'Exam reviews are only offered once, at the start of the semester. Reviews take place in my office: room S.3.11, Sanderring 8a, Würzburg. Book a slot and choose “Post-exam review”.'),
         acts: [[t('Termin für Klausureinsicht', 'Book a review'), FORM, 1]] },
-      { l: t('Ihre Abschlussarbeit bei Prof. Fuchs', 'Your thesis with Prof. Fuchs'), s: t('Noch freie Plätze fürs Sommersemester 2027', 'Places still available for summer semester 2027'),
+      { l: t('Ihre Abschlussarbeit bei Prof. Fuchs', 'Your thesis with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), s: t('Noch freie Plätze fürs Sommersemester 2027', 'Places still available for summer semester 2027'),
         a: t('Sie melden sich über ein kurzes Formular an, eine erste Themenidee genügt. Für das Sommersemester 2027 gibt es noch freie Plätze.', 'You register via a short form; a first topic idea is enough. There are still places available for summer semester 2027.'),
         acts: [[t('Alles zur Anmeldung', 'All about registration'), 'abschlussarbeiten/index.html#anmeldung'], [t('Anmeldeformular', 'Registration form'), APPLY, 1]] },
       { sep: t('Informieren', 'Learn more') },
       { l: t('Vorlesungen von Prof. Fuchs', 'Courses by Prof. Fuchs'), s: t('Winter- und Sommersemester', 'Winter and summer semester'), go: 'lehre/index.html' },
-      { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), s: t('Anmeldung und Betreuung', 'Registration and supervision'),
+      { l: t('Abschlussarbeiten bei Prof. Fuchs', 'Theses with Prof. Fuchs'), b: t('Noch Plätze frei · SoSe 2027', 'Places available · summer 2027'), s: t('Anmeldung und Betreuung', 'Registration and supervision'),
         q: t('Was möchten Sie wissen?', 'What would you like to know?'),
         opts: [
           { l: t('Wie melde ich mich an?', 'How do I register?'), a: t('Keine formelle Bewerbung: Sie füllen ein Formular aus, eine erste Themenidee genügt. Einmal pro Semester gibt es eine Frist, alle bekommen am selben Tag Rückmeldung.', 'No formal application: you fill in a form; a first topic idea is enough. There is one deadline per semester and everyone hears back on the same day.'), acts: [[t('Zur Anmeldung', 'Registration'), 'abschlussarbeiten/index.html#anmeldung']] },
@@ -39,6 +39,7 @@
           { l: t('Wie melde ich mich an?', 'How do I sign up?'), a: t('Spätestens im fünften Semester wählen Sie zwei von 19 Schwerpunkten, über die offizielle Schwerpunktwahl der Fakultät. Eine Bewerbung bei mir ist nicht nötig; Termine und Fristen kündigt der Fakultätsservice an.', 'By your fifth semester you choose two of 19 majors via the faculty\'s official major selection. No need to apply to me; the faculty office announces dates and deadlines.'), acts: [[t('Mehr zu den Schwerpunkten', 'More on the majors'), 'schwerpunkt/index.html']] },
           { l: t('Ich bin unsicher', 'I am not sure'), a: t('Beide führen ins moderne Marketing; der englische Major bringt zusätzlich Vertrieb und internationale Kommilitonen. Der Vergleich auf der Seite hilft bei der Entscheidung.', 'Both lead into modern marketing; the English major adds sales and international classmates. The comparison on the page helps you decide.'), acts: [[t('Zum Vergleich', 'Comparison'), 'schwerpunkt/index.html']] }
         ] },
+      { l: t('Newsletter Future of Marketing', 'Newsletter Future of Marketing'), s: t('Premium-Inhalte gratis für Studierende', 'Premium content free for students'), go: 'newsletter/index.html' },
       { l: t('Infos zu Prof. Fuchs', 'About Prof. Fuchs'), s: t('Werdegang, Forschung, Bücher', 'Background, research, books'), go: 'ueber-mich/index.html' }
     ]
   };
@@ -61,7 +62,7 @@
           + `</div><button type="button" class="link-change wz-restart">${L(t('Anderes Anliegen', 'Other request'))}</button>`;
       } else {
         html += `<div class="form-card__q">${L(node.q)}</div><div class="opt-list">`
-          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}</span><span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
+          + node.opts.map((o, i) => o.sep ? `<div class="wz-sep-row">${L(o.sep)}</div>` : `<button type="button" class="opt" data-i="${i}"><span class="opt__body"><span class="opt__title">${L(o.l)}${o.b ? ` <span class="opt__badge">${L(o.b)}</span>` : ''}</span>${o.s ? `<span class="opt__text">${L(o.s)}</span>` : ''}</span><span class="opt__arrow" aria-hidden="true">→</span></button>`).join('')
           + '</div>';
       }
       card.innerHTML = html;

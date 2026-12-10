@@ -117,3 +117,16 @@ function loadCal() {
   });
 }
 loadCal();
+
+// Newsletter: Premium-Zugang anfragen, Formular öffnet fertige E-Mail
+document.addEventListener('submit', function (e) {
+  var f = e.target;
+  if (!f.classList || !f.classList.contains('nl-form')) return;
+  e.preventDefault();
+  var name = (f.elements.name.value || '').trim(), mail = (f.elements.mail.value || '').trim();
+  var hint = f.querySelector('.form-hint');
+  if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { if (hint) hint.hidden = false; return; }
+  if (hint) hint.hidden = true;
+  var body = 'Hallo Herr Fuchs,\n\nich studiere bei Ihnen und möchte gern die Premium-Inhalte von Future of Marketing lesen.\n\nName: ' + name + '\nE-Mail für den Newsletter: ' + mail + '\n\nVielen Dank!';
+  location.href = 'mailto:andreas.fuchs@thws.de?subject=' + encodeURIComponent('Premium-Zugang Newsletter: ' + name) + '&body=' + encodeURIComponent(body);
+});
