@@ -751,7 +751,6 @@ button.opt { width: 100%; text-align: left; font: inherit; cursor: pointer; }
 @media (max-width: 640px) { .nav .nav-nl { display: none; } }
 .nav .nav-link { white-space: nowrap; }
 @media (min-width: 981px) and (max-width: 1240px) { .nav { gap: 12px 14px; } .nav .nav-link { font-size: 13.5px; } .nav-nl { padding: 6px 11px 7px; } .nav-nl__t { font-size: 13px; } }
-@media (min-width: 981px) and (max-width: 1240px) { .brand__sub { display: none; } }
 /* ---- Impressum / Datenschutz ------------------------------------------- */
 .legal { max-width: 820px; }
 .legal h2 { font-family: 'Libre Franklin', sans-serif; font-weight: 800; font-size: 19px; color: var(--ink-blue); margin: 28px 0 8px; }
